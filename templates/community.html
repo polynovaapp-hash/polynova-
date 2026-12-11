@@ -1,0 +1,32 @@
+{% extends "base.html" %}
+{% block title %}{{ t('Polynova Community') }} — Polynova{% endblock %}
+{% block content %}
+<section class="community-wrap">
+  <header class="community-heading"><div><p class="eyebrow">Polynova · {{ t('Community') }}</p><h1>{{ t('Meet learners. Share progress.') }}</h1><p class="lead">{{ t('Connect with language learners and celebrate the work you are putting in.') }}</p></div><a class="button button-green" href="{{ url_for('community.profile', user_id=current_user.id) }}">{{ t('View profile') }}</a></header>
+  <div class="community-layout">
+    <main class="community-main">
+      <section class="community-card compose-card"><p class="eyebrow">{{ t('Share an update') }}</p><p>{{ t('Write a short note or celebrate a learning milestone.') }}</p>
+        <form method="post" action="{{ url_for('community.create_post') }}" class="community-form"><input type="hidden" name="csrf_token" value="{{ csrf_token() }}">
+          <label class="sr-only" for="post-body">{{ t('Write your post…') }}</label><textarea id="post-body" name="body" maxlength="500" rows="4" required placeholder="{{ t('Write your post…') }}"></textarea>
+          <div class="community-form-row"><label>{{ t('Post type') }}<select name="post_type"><option value="note">{{ t('Note') }}</option><option value="achievement">{{ t('Learning achievement') }}</option></select></label>
+            <label>{{ t('Tag a learning language') }}<select name="language_id"><option value="">{{ t('No language tag') }}</option>{% for language in languages %}<option value="{{ language.id }}">{{ language.flag_emoji }} {{ language.name }}</option>{% endfor %}</select></label>
+            <button class="button button-bordeaux" type="submit">{{ t('Share post') }}</button></div>
+        </form>
+      </section>
+      <div class="feed-title"><h2>{{ t('Community feed') }}</h2><span>{{ posts|length }} {{ t('Posts')|lower }}</span></div>
+      {% for post in posts %}
+      <article class="community-card post-card">
+        <header class="post-header"><div class="post-author"><a class="avatar" href="{{ url_for('community.profile',user_id=post.user.id) }}" aria-hidden="true">{{ post.user.username[:1]|upper }}</a><div><a class="author-name" href="{{ url_for('community.profile',user_id=post.user.id) }}">{{ post.user.username }}</a><p class="post-meta">{{ post.created_at.strftime('%Y-%m-%d %H:%M') }}{% set learner=active_languages.get(post.user_id) %}{% if learner %} · {{ learner.flag_emoji }} {{ learner.name }} · {{ learner.current_level }} · {{ post.user.total_xp }} XP{% endif %}{% if post.language and (not learner or post.language.name != learner.name) %} · {{ post.language.flag_emoji }} {{ post.language.name }}{% endif %}</p></div></div>
+          <div class="post-badges">{% if post.user_id in following_ids %}<span class="community-badge">{{ t('Following') }}</span>{% endif %}{% if post.post_type == 'achievement' %}<span class="community-badge badge-achievement">{{ t('Achievement') }}</span>{% endif %}{% if post.user_id == current_user.id %}<form method="post" action="{{ url_for('community.delete_post',post_id=post.id) }}"><input type="hidden" name="csrf_token" value="{{ csrf_token() }}"><button class="quiet-button" type="submit">{{ t('Delete') }}</button></form>{% endif %}</div>
+        </header>
+        <p class="post-body">{{ post.body }}</p>
+        <div class="post-actions"><form method="post" action="{{ url_for('community.toggle_like',post_id=post.id) }}"><input type="hidden" name="csrf_token" value="{{ csrf_token() }}"><button class="quiet-button {{ 'is-liked' if post.id in liked_ids else '' }}" type="submit">{{ t('Unlike') if post.id in liked_ids else t('Like') }} · {{ like_counts.get(post.id,0) }}</button></form><span>{{ post.comments|length }} {{ t('Comment')|lower }}</span></div>
+        <div class="comments-list">{% for comment in post.comments[-5:] %}<div class="comment-item"><p><a href="{{ url_for('community.profile',user_id=comment.user.id) }}">{{ comment.user.username }}</a> <span>{{ comment.body }}</span></p>{% if comment.user_id == current_user.id %}<form method="post" action="{{ url_for('community.delete_comment',comment_id=comment.id) }}"><input type="hidden" name="csrf_token" value="{{ csrf_token() }}"><button class="quiet-button" type="submit">{{ t('Delete') }}</button></form>{% endif %}</div>{% endfor %}</div>
+        <form class="comment-form" method="post" action="{{ url_for('community.create_comment',post_id=post.id) }}"><input type="hidden" name="csrf_token" value="{{ csrf_token() }}"><label class="sr-only" for="comment-{{ post.id }}">{{ t('Write a comment…') }}</label><input id="comment-{{ post.id }}" type="text" name="body" maxlength="300" required placeholder="{{ t('Write a comment…') }}"><button class="quiet-button" type="submit">{{ t('Add comment') }}</button></form>
+      </article>
+      {% else %}<section class="community-card empty-community"><h2>{{ t('No posts yet') }}</h2><p>{{ t('Be the first to share a learning update.') }}</p></section>{% endfor %}
+    </main>
+    <aside class="community-sidebar"><section class="community-card sidebar-card"><p class="eyebrow">{{ t('Suggested learners') }}</p>{% for person in people %}<div class="suggested-person"><a href="{{ url_for('community.profile',user_id=person.id) }}"><span class="avatar avatar-small">{{ person.username[:1]|upper }}</span><span>{{ person.username }}<small>{{ person.total_xp }} XP</small></span></a><form method="post" action="{{ url_for('community.toggle_follow',user_id=person.id) }}"><input type="hidden" name="csrf_token" value="{{ csrf_token() }}"><button class="quiet-button" type="submit">{{ t('Follow') }}</button></form></div>{% else %}<p>{{ t('No learners to suggest right now.') }}</p>{% endfor %}</section></aside>
+  </div>
+</section>
+{% endblock %}

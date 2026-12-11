@@ -1,0 +1,20 @@
+{% extends "base.html" %}
+{% block title %}{{ t('Polynova Rooms') }} — Polynova{% endblock %}
+{% block content %}
+<section class="rooms-wrap">
+  <header class="rooms-heading"><div><p class="eyebrow">Polynova · {{ t('Study together') }}</p><h1>{{ t('Polynova Rooms') }}</h1><p class="lead">{{ t('Meet learners for audio practice, quizzes, and permission-based screen sharing.') }}</p></div></header>
+  <section class="room-panel room-create"><p class="eyebrow">{{ t('Create a room') }}</p><form method="post" action="{{ url_for('rooms.create_room') }}" class="room-create-form"><input type="hidden" name="csrf_token" value="{{ csrf_token() }}">
+    <label>{{ t('Room name') }}<input name="name" maxlength="140" required></label>
+    <label>{{ t('Learning language') }}<select name="language_id" required>{% for link in languages %}<option value="{{ link.language.id }}">{{ link.language.flag_emoji }} {{ link.language.name }}</option>{% endfor %}</select></label>
+    <label>{{ t('Room type') }}<select name="room_type"><option value="voice">{{ t('Voice room') }}</option><option value="quiz">{{ t('Quiz room') }}</option></select></label>
+    <label>{{ t('Level') }}<select name="level">{% for level in levels %}<option value="{{ level }}">{{ level }}</option>{% endfor %}</select></label>
+    <label>{{ t('Topic') }}<input name="topic" maxlength="120" required placeholder="{{ t('Everyday practice') }}"></label>
+    <label class="room-check"><input type="checkbox" name="allows_screen_sharing">{{ t('Allow screen sharing in this room') }}</label>
+    <button class="button button-bordeaux" type="submit">{{ t('Create room') }}</button>
+  </form>{% if not languages %}<p class="room-notice">{{ t('Choose a learning language before creating a room.') }} <a href="{{ url_for('placement.languages') }}">{{ t('Learning setup') }}</a></p>{% endif %}</section>
+  <div class="rooms-list-heading"><h2>{{ t('Active rooms') }}</h2><span>{{ rooms|length }}</span></div>
+  <section class="rooms-grid">{% for room in rooms %}<article class="room-card"><header><span class="room-type-badge">{{ t('Quiz room') if room.room_type == 'quiz' else t('Voice room') }}</span><span class="room-count">{{ room.members|length }} / {{ room.max_members }} {{ t('Participants')|lower }}</span></header><h2>{{ room.name }}</h2><p class="room-language">{{ room.language.flag_emoji }} {{ room.language.name }} · {{ room.level }}</p><p class="room-topic">{{ t('Topic') }}: {{ room.topic }}</p><p class="room-host">{{ t('Hosted by') }} <a href="{{ url_for('community.profile',user_id=room.host.id) }}">{{ room.host.username }}</a></p>
+  {% if current_user.id in room.members|map(attribute='user_id')|list %}<a class="button button-green" href="{{ url_for('rooms.detail',room_id=room.id) }}">{{ t('Open room') }}</a>{% else %}<form method="post" action="{{ url_for('rooms.join',room_id=room.id) }}"><input type="hidden" name="csrf_token" value="{{ csrf_token() }}"><button class="button button-green" type="submit">{{ t('Join room') }}</button></form>{% endif %}
+  {% if room.allows_screen_sharing %}<span class="room-share-indicator">{{ t('Screen sharing enabled') }}</span>{% endif %}</article>{% else %}<section class="room-panel rooms-empty"><h2>{{ t('No active rooms') }}</h2><p>{{ t('Create a room or come back when another learner opens one.') }}</p></section>{% endfor %}</section>
+</section>
+{% endblock %}

@@ -1,0 +1,11 @@
+<!doctype html>
+<html lang="{{ current_lang }}">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="var(--brand-dark-green)"><title>{% block title %}{{ t('Admin Panel') }} · Polynova{% endblock %}</title>
+  <link rel="manifest" href="{{ url_for('static',filename='manifest.json') }}"><link rel="stylesheet" href="{{ url_for('static',filename='css/style.css') }}">
+</head>
+<body class="admin-app"><header class="admin-topbar"><a class="admin-brand" href="{{ url_for('admin.index') }}">Polynova<span>.</span><small>{{ t('Administration') }}</small></a>
+  <nav class="admin-nav" aria-label="{{ t('Admin navigation') }}"><a href="{{ url_for('admin.index') }}">{{ t('Overview') }}</a><a href="{{ url_for('admin.users') }}">{{ t('Users') }}</a><a href="{{ url_for('admin.questions') }}">{{ t('Questions and Answers') }}</a><a href="{{ url_for('admin.index') }}#moderation">{{ t('Moderation') }}</a></nav>
+  <div class="admin-top-actions"><form class="explanation-switch" method="post" action="{{ url_for('placement.set_explanation_language') }}"><input type="hidden" name="csrf_token" value="{{ csrf_token() }}"><label class="sr-only" for="admin-lang">{{ t('Explanation language') }}</label><select id="admin-lang" name="explanation_lang" data-auto-submit><option value="en" {{ 'selected' if current_lang=='en' }}>English</option><option value="tr" {{ 'selected' if current_lang=='tr' }}>Türkçe</option><option value="az" {{ 'selected' if current_lang=='az' }}>Azərbaycan dili</option></select></form><a class="admin-logout" href="{{ url_for('auth.logout') }}">{{ t('Log out') }}</a></div>
+</header><main class="admin-shell">{% with messages=get_flashed_messages(with_categories=true) %}{% if messages %}<div class="flash-list">{% for category,message in messages %}<p class="flash flash-{{ category }}">{{ message }}</p>{% endfor %}</div>{% endif %}{% endwith %}{% block content %}{% endblock %}</main><script src="{{ url_for('static',filename='js/main.js') }}" defer></script></body></html>

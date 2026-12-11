@@ -1,0 +1,58 @@
+{% extends "base.html" %}
+{% block title %}{{ t('AI conversation practice',current_user.explanation_lang) }} — Polynova{% endblock %}
+{% block content %}
+<section class="ai-chat-page">
+  <header class="ai-chat-heading">
+    <div><p class="eyebrow">Polynova · {{ t('AI Conversation',current_user.explanation_lang) }}</p>
+      <h1>{{ t('AI conversation practice',current_user.explanation_lang) }}</h1>
+      <p class="lead">{{ t('Practice in your learning language with supportive feedback.',current_user.explanation_lang) }}</p>
+    </div>
+    <div class="ai-chat-level"><strong>{{ row.language.flag_emoji }} {{ row.language.name }}</strong><span>{{ row.current_level }} · {{ t(row.primary_goal or 'Daily Life',current_user.explanation_lang) }}</span><small>{{ t('Explanation language',current_user.explanation_lang) }}: {{ current_user.explanation_lang|upper }}</small></div>
+  </header>
+
+  {% if conversation %}
+  <div class="ai-chat-layout" data-ai-chat data-message-url="{{ url_for('ai_chat.send_message',conversation_id=conversation.id) }}" data-complete-url="{{ url_for('ai_chat.complete_conversation',conversation_id=conversation.id) }}" data-you="{{ t('You',current_user.explanation_lang) }}" data-partner="{{ t('AI partner',current_user.explanation_lang) }}" data-correction="{{ t('Suggested correction',current_user.explanation_lang) }}" data-example="{{ t('Example sentence',current_user.explanation_lang) }}" data-confirm-finish="{{ t('Confirm finish for 15 XP',current_user.explanation_lang) }}" data-request-error="{{ t('Request failed. Please try again.',current_user.explanation_lang) }}" data-offline-message="{{ t('Offline response used',current_user.explanation_lang) }}">
+    <section class="ai-chat-panel" aria-label="{{ t('Conversation',current_user.explanation_lang) }}">
+      <header class="ai-chat-panel-heading"><div><p class="eyebrow">{{ t('Scenario',current_user.explanation_lang) }} · {{ t(topics|selectattr('id','equalto',conversation.topic)|map(attribute='label')|first or 'Everyday travel',current_user.explanation_lang) }}</p><h2>{{ t(conversation.unit.title,current_lang) if conversation.unit else t(topics|selectattr('id','equalto',conversation.topic)|map(attribute='label')|first or 'Everyday travel',current_lang) }}</h2><p>{{ t('Practice turns',current_user.explanation_lang) }}: <span data-turn-count>{{ user_turns }}</span> / {{ minimum_turns }}</p></div><span class="ai-mode-badge">{{ t('AI API configured',current_user.explanation_lang) if ai_enabled else t('Offline practice is ready',current_user.explanation_lang) }}</span></header>
+      {% if word_count %}<p class="ai-context-note">{{ t('Course words available',current_user.explanation_lang) }}: {{ word_count }} · {{ t('Use the topic and course vocabulary as practice; the offline mode uses examples and a small set of clear corrections.',current_user.explanation_lang) }}</p>{% endif %}
+      <div class="chat-transcript" data-chat-transcript aria-live="polite" aria-relevant="additions text">
+        {% for message in messages %}
+        <article class="chat-message chat-{{ message.role }}">
+          <p class="chat-speaker">{{ t('You',current_user.explanation_lang) if message.role == 'user' else t('AI partner',current_user.explanation_lang) }}</p>
+          <p class="chat-message-text">{{ message.content if message.role == 'user' else message.reply }}</p>
+          {% if message.role == 'assistant' and message.feedback %}<p class="chat-feedback">{{ message.feedback }}</p>{% endif %}
+          {% if message.role == 'assistant' and message.correction %}<div class="chat-correction"><strong>{{ t('Suggested correction',current_user.explanation_lang) }}</strong><p>{{ message.correction.original }} → {{ message.correction.corrected }}</p><small>{{ message.correction.explanation }}</small></div>{% endif %}
+          {% if message.role == 'assistant' and message.example_sentence %}<p class="chat-example"><strong>{{ t('Example sentence',current_user.explanation_lang) }}:</strong> <span lang="{{ row.language.code }}">{{ message.example_sentence }}</span></p>{% endif %}
+        </article>
+        {% else %}<p class="chat-empty">{{ t('Start a conversation to see your saved chat history here.',current_user.explanation_lang) }}</p>{% endfor %}
+      </div>
+      <p class="chat-status" data-chat-status role="status"></p>
+      {% if not completed %}
+      <form class="chat-compose" data-message-form>
+        <input type="hidden" name="csrf_token" value="{{ csrf_token() }}">
+        <label class="sr-only" for="chat-message">{{ t('Send a message',current_user.explanation_lang) }}</label>
+        <textarea id="chat-message" name="message" rows="3" maxlength="1200" required placeholder="{{ t('Write in your learning language…',current_user.explanation_lang) }}"></textarea>
+        <div class="chat-compose-actions"><small>1200 {{ t('character limit',current_user.explanation_lang) }}</small><button class="button button-green" type="submit">{{ t('Send',current_user.explanation_lang) }}</button></div>
+      </form>
+      <div class="chat-finish-row"><span>{{ t('Finish after at least three practice turns to earn 15 XP.',current_user.explanation_lang) }}</span><form method="post" action="{{ url_for('ai_chat.complete_conversation',conversation_id=conversation.id) }}" data-complete-form><input type="hidden" name="csrf_token" value="{{ csrf_token() }}"><button class="button button-bordeaux" type="submit" {{ 'disabled' if user_turns < minimum_turns }}>{{ t('Finish conversation',current_user.explanation_lang) }} · +15 XP</button></form></div>
+      {% else %}<p class="chat-completed">{{ t('Conversation completed',current_user.explanation_lang) }} · +15 XP</p>{% endif %}
+    </section>
+
+    <aside class="ai-chat-sidebar">
+      <section class="ai-chat-side-card"><p class="eyebrow">{{ t('Start a different conversation',current_user.explanation_lang) }}</p>
+        <form method="post" action="{{ url_for('ai_chat.new_conversation') }}" class="chat-start-form"><input type="hidden" name="csrf_token" value="{{ csrf_token() }}"><label for="new-topic">{{ t('Scenario',current_user.explanation_lang) }}</label><select id="new-topic" name="topic">{% for topic in topics %}<option value="{{ topic.id }}" {{ 'selected' if topic.id == 'daily_travel' }}>{{ t(topic.label,current_lang) }}</option>{% endfor %}</select>{% if accessible_units %}<label for="new-unit">{{ t('Practice my current unit',current_user.explanation_lang) }}</label><select id="new-unit" name="unit_id">{% for unit in accessible_units %}<option value="{{ unit.id }}">{{ unit.title }}</option>{% endfor %}</select>{% endif %}<button class="button button-small" type="submit">{{ t('Start a new conversation',current_user.explanation_lang) }}</button></form>
+      </section>
+      <section class="ai-chat-side-card"><p class="eyebrow">{{ t('Your conversations',current_user.explanation_lang) }}</p>{% if history %}<ul class="chat-history">{% for item in history %}{% set history_topic=topics|selectattr('id','equalto',item.topic)|map(attribute='label')|first %}<li><a href="{{ url_for('ai_chat.conversation_page',conversation_id=item.id) }}">{{ item.unit.title if item.unit else history_topic }}<small>{{ item.updated_at.strftime('%Y-%m-%d %H:%M') }}</small></a></li>{% endfor %}</ul>{% else %}<p>{{ t('No conversation yet',current_user.explanation_lang) }}</p>{% endif %}</section>
+    </aside>
+  </div>
+  {% else %}
+  <div class="ai-chat-layout">
+    <section class="ai-chat-panel ai-chat-welcome"><p class="eyebrow">{{ t('Scenario',current_user.explanation_lang) }} · <span class="ai-mode-badge">{{ t('AI API configured',current_user.explanation_lang) if ai_enabled else t('Offline practice is ready',current_user.explanation_lang) }}</span></p><h2>{{ t('Select a scenario',current_user.explanation_lang) }}</h2><p>{{ t('Use the topic and course vocabulary as practice; the offline mode uses examples and a small set of clear corrections.',current_user.explanation_lang) }}</p>
+      <form method="post" action="{{ url_for('ai_chat.new_conversation') }}" class="chat-start-form"><input type="hidden" name="csrf_token" value="{{ csrf_token() }}"><label for="new-topic">{{ t('Scenario',current_user.explanation_lang) }}</label><select id="new-topic" name="topic">{% for topic in topics %}<option value="{{ topic.id }}" {{ 'selected' if topic.id == 'daily_travel' }}>{{ t(topic.label,current_lang) }}</option>{% endfor %}</select>{% if accessible_units %}<label for="new-unit">{{ t('Practice my current unit',current_user.explanation_lang) }}</label><select id="new-unit" name="unit_id">{% for unit in accessible_units %}<option value="{{ unit.id }}">{{ unit.title }}</option>{% endfor %}</select>{% endif %}<button class="button button-green" type="submit">{{ t('Start a new conversation',current_user.explanation_lang) }}</button></form>
+    </section>
+    <aside class="ai-chat-sidebar"><section class="ai-chat-side-card"><p class="eyebrow">{{ t('Your conversations',current_user.explanation_lang) }}</p>{% if history %}<ul class="chat-history">{% for item in history %}{% set history_topic=topics|selectattr('id','equalto',item.topic)|map(attribute='label')|first %}<li><a href="{{ url_for('ai_chat.conversation_page',conversation_id=item.id) }}">{{ item.unit.title if item.unit else history_topic }}<small>{{ item.updated_at.strftime('%Y-%m-%d %H:%M') }}</small></a></li>{% endfor %}</ul>{% else %}<p>{{ t('No conversation yet',current_user.explanation_lang) }}</p>{% endif %}</section></aside>
+  </div>
+  {% endif %}
+</section>
+{% endblock %}
+{% block scripts %}<script src="{{ url_for('static',filename='js/chat.js') }}" defer></script>{% endblock %}

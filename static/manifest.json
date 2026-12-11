@@ -1,0 +1,19 @@
+{
+  "id": "/",
+  "name": "Polynova",
+  "short_name": "Polynova",
+  "description": "Learn a language. Find your voice.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#F5DABF",
+  "theme_color": "#0F3D3A",
+  "icons": [
+    {
+      "src": "/static/images/polynova-icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
