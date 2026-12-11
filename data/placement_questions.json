@@ -1,0 +1,1402 @@
+[
+  {
+    "language": "zh",
+    "level": "A2",
+    "prompt_en": "你好！你叫什么名字？ (Nǐ hǎo! Nǐ jiào shénme míngzi?)",
+    "prompt_tr": "你好！你叫什么名字？ (Nǐ hǎo! Nǐ jiào shénme míngzi?)",
+    "prompt_az": "你好！你叫什么名字？ (Nǐ hǎo! Nǐ jiào shénme míngzi?)",
+    "options_en": [
+      "Hello! What is your name?",
+      "Hello! Where do you live?",
+      "See you tomorrow."
+    ],
+    "options_tr": [
+      "Merhaba! Senin adın ne?",
+      "Merhaba! Nerede yaşıyorsun?",
+      "Yarın görüşürüz."
+    ],
+    "options_az": [
+      "Salam! Sənin adın nədir?",
+      "Salam! Harada yaşayırsan?",
+      "Sabah görüşərik."
+    ],
+    "correct_en": "Hello! What is your name?",
+    "correct_tr": "Merhaba! Senin adın ne?",
+    "correct_az": "Salam! Sənin adın nədir?",
+    "exp_en": "'你好' (Nǐ hǎo) means 'Hello', and '你叫什么名字？' asks 'What is your name?'.",
+    "exp_tr": "'你好' (Nǐ hǎo) 'Merhaba', '你叫什么名字？' ise 'Adın ne?' anlamına gelir.",
+    "exp_az": "'你好' (Nǐ hǎo) 'Salam', '你叫什么名字？' isə 'Sənin adın nədir?' deməkdir."
+  },
+  {
+    "language": "zh",
+    "level": "A2",
+    "prompt_en": "你喜欢什么？ (Nǐ xǐhuan shénme?)",
+    "prompt_tr": "你喜欢什么？ (Nǐ xǐhuan shénme?)",
+    "prompt_az": "你喜欢什么？ (Nǐ xǐhuan shénme?)",
+    "options_en": [
+      "I read books.",
+      "I listen to music.",
+      "What do you like?"
+    ],
+    "options_tr": [
+      "Kitap okuyorum.",
+      "Müzik dinliyorum.",
+      "Sen neyi seversin?"
+    ],
+    "options_az": [
+      "Mən kitab oxuyuram.",
+      "Mən musiqi dinləyirəm.",
+      "Sən nəyi sevirsən?"
+    ],
+    "correct_en": "What do you like?",
+    "correct_tr": "Sen neyi seversin?",
+    "correct_az": "Sən nəyi sevirsən?",
+    "exp_en": "'喜欢' (xǐhuan) means 'to like' and '什么' (shénme) means 'what'.",
+    "exp_tr": "'喜欢' (xǐhuan) 'sevmek/hoşlanmak', '什么' (shénme) ise 'ne' demektir.",
+    "exp_az": "'喜欢' (xǐhuan) 'xoşlamaq/sevmək', '什么' (shénme) isə 'nə' deməkdir."
+  },
+  {
+    "language": "zh",
+    "level": "B1",
+    "prompt_en": "我每天早上七点起床。 (Wǒ měitiān zǎoshang qī diǎn qǐchuáng.)",
+    "prompt_tr": "我每天早上七点起床。 (Wǒ měitiān zǎoshang qī diǎn qǐchuáng.)",
+    "prompt_az": "我每天早上七点起床。 (Wǒ měitiān zǎoshang qī diǎn qǐchuáng.)",
+    "options_en": [
+      "I sleep at 7 every day.",
+      "I wake up at 7 every morning.",
+      "I go to school at 7."
+    ],
+    "options_tr": [
+      "Her gün saat 7'de uyurum.",
+      "Her sabah saat 7'de uyanırım.",
+      "Saat 7'de okula giderim."
+    ],
+    "options_az": [
+      "Mən hər gün saat 7-də yatıram.",
+      "Mən hər səhər saat 7-də oyanıram.",
+      "Mən saat 7-də məktəbə gedirəm."
+    ],
+    "correct_en": "I wake up at 7 every morning.",
+    "correct_tr": "Her sabah saat 7'de uyanırım.",
+    "correct_az": "Mən hər səhər saat 7-də oyanıram.",
+    "exp_en": "'每天早上' means 'every morning' and '起床' means 'to get up/wake up'.",
+    "exp_tr": "'每天早上' 'her sabah', '起床' ise 'uyanmak/yataktan kalkmak' demektir.",
+    "exp_az": "'每天早上' 'hər səhər', '起床' isə 'oyanmaq/yataqdan qalxmaq' deməkdir."
+  },
+  {
+    "language": "zh",
+    "level": "B1",
+    "prompt_en": "因为今天很冷，所以我不出去。 (Yīnwèi jīntiān hěn lěng, suǒyǐ wǒ bú chūqù.)",
+    "prompt_tr": "因为今天很冷，所以我不出去。 (Yīnwèi jīntiān hěn lěng, suǒyǐ wǒ bú chūqù.)",
+    "prompt_az": "因为今天很冷，所以我不出去。 (Yīnwèi jīntiān hěn lěng, suǒyǐ wǒ bú chūqù.)",
+    "options_en": [
+      "I walk because it is warm today.",
+      "It is cold today, yet I go out.",
+      "I am not going out because it is cold today."
+    ],
+    "options_tr": [
+      "Bugün sıcak olduğu için yürüyorum.",
+      "Bugün soğuk ama dışarı çıkıyorum.",
+      "Bugün soğuk olduğu için dışarı çıkmıyorum."
+    ],
+    "options_az": [
+      "Bu gün isti olduğuna görə gəzirəm.",
+      "Bu gün soyuqdur, amma çölə çıxıram.",
+      "Bu gün soyuq olduğuna görə çölə çıxmıram."
+    ],
+    "correct_en": "I am not going out because it is cold today.",
+    "correct_tr": "Bugün soğuk olduğu için dışarı çıkmıyorum.",
+    "correct_az": "Bu gün soyuq olduğuna görə çölə çıxmıram.",
+    "exp_en": "'因为……所以……' (yīnwèi... suǒyǐ...) connects cause and result ('because... therefore...').",
+    "exp_tr": "'因为……所以……' (yīnwèi... suǒyǐ...) neden-sonuç bağlacıdır.",
+    "exp_az": "'因为……所以……' (yīnwèi... suǒyǐ...) səbəb-nəticə bağlayıcısıdır."
+  },
+  {
+    "language": "zh",
+    "level": "B2",
+    "prompt_en": "如果有时间，我想学习中文。 (Rúguǒ yǒu shíjiān, wǒ xiǎng xuéxí Zhōngwén.)",
+    "prompt_tr": "如果有时间，我想学习中文。 (Rúguǒ yǒu shíjiān, wǒ xiǎng xuéxí Zhōngwén.)",
+    "prompt_az": "如果有时间，我想学习中文。 (Rúguǒ yǒu shíjiān, wǒ xiǎng xuéxí Zhōngwén.)",
+    "options_en": [
+      "I dislike studying Chinese.",
+      "If I have time, I want to study Chinese.",
+      "I already know Chinese well."
+    ],
+    "options_tr": [
+      "Çince öğrenmeyi sevmiyorum.",
+      "Vaktim olursa Çince öğrenmek istiyorum.",
+      "Çinceyi zaten iyi biliyorum."
+    ],
+    "options_az": [
+      "Çin dilini öyrənməyi sevmirəm.",
+      "Vaxtım olsa, Çin dili öyrənmək istəyirəm.",
+      "Çin dilini artıq yaxşı bilirəm."
+    ],
+    "correct_en": "If I have time, I want to study Chinese.",
+    "correct_tr": "Vaktim olursa Çince öğrenmek istiyorum.",
+    "correct_az": "Vaxtım olsa, Çin dili öyrənmək istəyirəm.",
+    "exp_en": "'如果' (rúguǒ) introduces a conditional clause ('if').",
+    "exp_tr": "'如果' (rúguǒ) koşul cümlesi kurar ('eğer').",
+    "exp_az": "'如果' (rúguǒ) şərt budaq cümləsi yaradır ('əgər')."
+  },
+  {
+    "language": "zh",
+    "level": "B2",
+    "prompt_en": "他虽然很累，但是还在工作。 (Tā suīrán hěn lèi, dànshì hái zài gōngzuò.)",
+    "prompt_tr": "他虽然很累，但是还在工作。 (Tā suīrán hěn lèi, dànshì hái zài gōngzuò.)",
+    "prompt_az": "他虽然很累，但是还在工作。 (Tā suīrán hěn lèi, dànshì hái zài gōngzuò.)",
+    "options_en": [
+      "He is tired and stopped working.",
+      "Although he is tired, he is still working.",
+      "He never works."
+    ],
+    "options_tr": [
+      "Yorgun ve çalışmayı bıraktı.",
+      "Yorgun olmasına rağmen hâlâ çalışıyor.",
+      "Hiç çalışmaz."
+    ],
+    "options_az": [
+      "O yorğundur və işləməyi dayandırıb.",
+      "O yorğundur, amma işləməyə davam edir.",
+      "O heç vaxt işləmir."
+    ],
+    "correct_en": "Although he is tired, he is still working.",
+    "correct_tr": "Yorgun olmasına rağmen hâlâ çalışıyor.",
+    "correct_az": "O yorğundur, amma işləməyə davam edir.",
+    "exp_en": "'虽然……但是……' expresses concession ('although... but...').",
+    "exp_tr": "'虽然……但是……' karşıtlık bildirir ('-mesine rağmen... ama...').",
+    "exp_az": "'虽然……但是……' qarşılaşdırma bildirir ('baxmayaraq ki... amma...')."
+  },
+  {
+    "language": "zh",
+    "level": "C1",
+    "prompt_en": "我觉得学习语言需要很多耐心。 (Wǒ juéde xuéxí yǔyán xūyào hěn duō nàixīn.)",
+    "prompt_tr": "我觉得学习语言需要很多耐心。 (Wǒ juéde xuéxí yǔyán xūyào hěn duō nàixīn.)",
+    "prompt_az": "我觉得学习语言需要很多耐心。 (Wǒ juéde xuéxí yǔyán xūyào hěn duō nàixīn.)",
+    "options_en": [
+      "Learning a language is fast and effortless.",
+      "Learning a language requires a lot of patience.",
+      "You only need a book to learn a language."
+    ],
+    "options_tr": [
+      "Dil öğrenmek hızlı ve kolaydır.",
+      "Dil öğrenmek çok sabır gerektirir.",
+      "Dil öğrenmek için sadece kitap gerekir."
+    ],
+    "options_az": [
+      "Dil öyrənmək asan və sürətlidir.",
+      "Dil öyrənmək üçün səbir lazımdır.",
+      "Dil öyrənmək üçün yalnız kitab lazımdır."
+    ],
+    "correct_en": "Learning a language requires a lot of patience.",
+    "correct_tr": "Dil öğrenmek çok sabır gerektirir.",
+    "correct_az": "Dil öyrənmək üçün səbir lazımdır.",
+    "exp_en": "'需要' (xūyào) means 'to require/need' and '耐心' (nàixīn) means 'patience'.",
+    "exp_tr": "'需要' (xūyào) 'gerektirmek', '耐心' (nàixīn) ise 'sabır' demektir.",
+    "exp_az": "'需要' (xūyào) 'lazım olmaq/tələb etmək', '耐心' (nàixīn) isə 'səbir' deməkdir."
+  },
+  {
+    "language": "zh",
+    "level": "C1",
+    "prompt_en": "他没有放弃自己的梦想。 (Tā méiyǒu fàngqì zìjǐ de mèngxiǎng.)",
+    "prompt_tr": "他没有放弃自己的梦想。 (Tā méiyǒu fàngqì zìjǐ de mèngxiǎng.)",
+    "prompt_az": "他没有放弃自己的梦想。 (Tā méiyǒu fàngqì zìjǐ de mèngxiǎng.)",
+    "options_en": [
+      "He forgot his dream.",
+      "He did not give up on his dream.",
+      "He found a new dream."
+    ],
+    "options_tr": [
+      "Hayalini unuttu.",
+      "Kendi hayalinden vazgeçmedi.",
+      "Yeni bir hayal buldu."
+    ],
+    "options_az": [
+      "O, arzusunu unudub.",
+      "O, arzusundan əl çəkməyib.",
+      "O, yeni arzu tapıb."
+    ],
+    "correct_en": "He did not give up on his dream.",
+    "correct_tr": "Kendi hayalinden vazgeçmedi.",
+    "correct_az": "O, arzusundan əl çəkməyib.",
+    "exp_en": "'放弃' (fàngqì) means 'to give up' and '梦想' (mèngxiǎng) means 'dream'.",
+    "exp_tr": "'放弃' (fàngqì) 'vazgeçmek', '梦想' (mèngxiǎng) ise 'hayal' anlamına gelir.",
+    "exp_az": "'放弃' (fàngqì) 'əl çəkmək', '梦想' (mèngxiǎng) isə 'arzu/xəyal' deməkdir."
+  },
+  {
+    "language": "zh",
+    "level": "C2",
+    "prompt_en": "即使遇到困难，也不要轻易放弃。 (Jíshǐ yùdào kùnnan, yě búyào qīngyì fàngqì.)",
+    "prompt_tr": "即使遇到困难，也不要轻易放弃。 (Jíshǐ yùdào kùnnan, yě búyào qīngyì fàngqì.)",
+    "prompt_az": "即使遇到困难，也不要轻易放弃。 (Jíshǐ yùdào kùnnan, yě búyào qīngyì fàngqì.)",
+    "options_en": [
+      "Stop immediately when trouble arises.",
+      "Even if you face difficulties, do not give up easily.",
+      "Stay away from all difficulties."
+    ],
+    "options_tr": [
+      "Zorluk çıkınca hemen dur.",
+      "Zorluklarla karşılaşsan bile kolayca pes etme.",
+      "Zorluklardan uzak dur."
+    ],
+    "options_az": [
+      "Çətinlik yarananda dərhal dayan.",
+      "Çətinlik olsa belə, asanlıqla təslim olma.",
+      "Çətinliklərdən uzaq dur."
+    ],
+    "correct_en": "Even if you face difficulties, do not give up easily.",
+    "correct_tr": "Zorluklarla karşılaşsan bile kolayca pes etme.",
+    "correct_az": "Çətinlik olsa belə, asanlıqla təslim olma.",
+    "exp_en": "'即使……也……' means 'even if...' and '轻易' means 'lightly/easily'.",
+    "exp_tr": "'即使……也……' '-se bile...', '轻易' ise 'kolayca' demektir.",
+    "exp_az": "'即使……也……' 'sə belə...', '轻易' isə 'asanlıqla' deməkdir."
+  },
+  {
+    "language": "zh",
+    "level": "C2",
+    "prompt_en": "真正的进步不在于速度，而在于能否坚持下去。 (Zhēnzhèng de jìnbù bú zàiyú sùdù, ér zàiyú néngfǒu jiānchí xiàqù.)",
+    "prompt_tr": "真正的进步不在于速度，而在于能否坚持下去。 (Zhēnzhèng de jìnbù bú zàiyú sùdù, ér zàiyú néngfǒu jiānchí xiàqù.)",
+    "prompt_az": "真正的进步不在于速度，而在于能否坚持下去。 (Zhēnzhèng de jìnbù bú zàiyú sùdù, ér zàiyú néngfǒu jiānchí xiàqù.)",
+    "options_en": [
+      "Progress depends only on working fast.",
+      "You must never make mistakes to improve.",
+      "True progress depends on perseverance rather than speed."
+    ],
+    "options_tr": [
+      "İlerleme yalnızca hızlı çalışmaya bağlıdır.",
+      "Gelişmek için hiç hata yapmamak gerekir.",
+      "Gerçek ilerleme hızda değil, sürdürebilmekte yatar."
+    ],
+    "options_az": [
+      "İnkişaf yalnız sürətli işləməkdən asılıdır.",
+      "İnkişaf üçün heç vaxt səhv etməmək lazımdır.",
+      "Əsl inkişaf davamlılıqdan asılıdır."
+    ],
+    "correct_en": "True progress depends on perseverance rather than speed.",
+    "correct_tr": "Gerçek ilerleme hızda değil, sürdürebilmekte yatar.",
+    "correct_az": "Əsl inkişaf davamlılıqdan asılıdır.",
+    "exp_en": "'不在于……而在于……' contrasts two factors ('lies not in... but in...').",
+    "exp_tr": "'不在于……而在于……' kalıbı '...da değil, ...da yatar' karşıtlığını kurar.",
+    "exp_az": "'不在于……而在于……' quruluşu iki amili qarşılaşdırır."
+  },
+  {
+    "language": "ru",
+    "level": "A2",
+    "prompt_en": "Как тебя зовут?",
+    "prompt_tr": "Как тебя зовут?",
+    "prompt_az": "Как тебя зовут?",
+    "options_en": [
+      "Where do you live?",
+      "What is your name?",
+      "How old are you?"
+    ],
+    "options_tr": [
+      "Nerede yaşıyorsun?",
+      "Senin adın ne?",
+      "Kaç yaşındasın?"
+    ],
+    "options_az": [
+      "Harada yaşayırsan?",
+      "Sənin adın nədir?",
+      "Neçə yaşın var?"
+    ],
+    "correct_en": "What is your name?",
+    "correct_tr": "Senin adın ne?",
+    "correct_az": "Sənin adın nədir?",
+    "exp_en": "'Как тебя зовут?' is the standard informal way to ask someone's name in Russian.",
+    "exp_tr": "'Как тебя зовут?' Rusçada samimi dilde 'Adın ne?' demektir.",
+    "exp_az": "'Как тебя зовут?' rus dilində 'Sənin adın nədir?' sualıdır."
+  },
+  {
+    "language": "ru",
+    "level": "A2",
+    "prompt_en": "Я каждый день пью кофе утром.",
+    "prompt_tr": "Я каждый день пью кофе утром.",
+    "prompt_az": "Я каждый день пью кофе утром.",
+    "options_en": [
+      "I drink coffee every morning.",
+      "I drink tea in the evening.",
+      "I do not like coffee."
+    ],
+    "options_tr": [
+      "Her gün sabah kahve içerim.",
+      "Akşam çay içerim.",
+      "Kahveyi sevmem."
+    ],
+    "options_az": [
+      "Mən hər gün səhər qəhvə içirəm.",
+      "Mən axşam çay içirəm.",
+      "Mən qəhvə sevmirəm."
+    ],
+    "correct_en": "I drink coffee every morning.",
+    "correct_tr": "Her gün sabah kahve içerim.",
+    "correct_az": "Mən hər gün səhər qəhvə içirəm.",
+    "exp_en": "'Каждый день' means 'every day' and 'утром' means 'in the morning'.",
+    "exp_tr": "'Каждый день' 'her gün', 'утром' ise 'sabahleyin' anlamına gelir.",
+    "exp_az": "'Каждый день' 'hər gün', 'утром' isə 'səhər' deməkdir."
+  },
+  {
+    "language": "ru",
+    "level": "B1",
+    "prompt_en": "Вчера я не пошёл в университет, потому что заболел.",
+    "prompt_tr": "Вчера я не пошёл в университет, потому что заболел.",
+    "prompt_az": "Вчера я не пошёл в университет, потому что заболел.",
+    "options_en": [
+      "Yesterday I was late for university.",
+      "Yesterday I didn't go to university because I got sick.",
+      "Tomorrow I will go to university."
+    ],
+    "options_tr": [
+      "Dün üniversiteye geç kaldım.",
+      "Dün hastalandığım için üniversiteye gitmedim.",
+      "Yarın üniversiteye gideceğim."
+    ],
+    "options_az": [
+      "Dünən universitetə gecikdim.",
+      "Dünən xəstələndiyim üçün universitetə getmədim.",
+      "Sabah universitetə gedəcəyəm."
+    ],
+    "correct_en": "Yesterday I didn't go to university because I got sick.",
+    "correct_tr": "Dün hastalandığım için üniversiteye gitmedim.",
+    "correct_az": "Dünən xəstələndiyim üçün universitetə getmədim.",
+    "exp_en": "'Потому что' introduces a reason ('because') and 'заболел' means 'fell ill'.",
+    "exp_tr": "'Потому что' 'çünkü' anlamında neden bildirir, 'заболел' 'hastalandım' demektir.",
+    "exp_az": "'Потому что' səbəb bildirir, 'заболел' isə 'xəstələndim' deməkdir."
+  },
+  {
+    "language": "ru",
+    "level": "B1",
+    "prompt_en": "Если у меня будет время, я помогу тебе.",
+    "prompt_tr": "Если у меня будет время, я помогу тебе.",
+    "prompt_az": "Если у меня будет время, я помогу тебе.",
+    "options_en": [
+      "If I have time, I will help you.",
+      "I will ask you for help.",
+      "I didn't come because I had no time."
+    ],
+    "options_tr": [
+      "Vaktim olursa sana yardım edeceğim.",
+      "Senden yardım isteyeceğim.",
+      "Vaktim olmadığı için gelmedim."
+    ],
+    "options_az": [
+      "Vaxtım olsa, sənə kömək edəcəyəm.",
+      "Mən səndən kömək istəyəcəyəm.",
+      "Vaxtım olmadığı üçün gəlmədim."
+    ],
+    "correct_en": "If I have time, I will help you.",
+    "correct_tr": "Vaktim olursa sana yardım edeceğim.",
+    "correct_az": "Vaxtım olsa, sənə kömək edəcəyəm.",
+    "exp_en": "'Если' introduces a future condition ('if') paired with future perfective 'помогу'.",
+    "exp_tr": "'Если' koşul bağlacıdır ('eğer') ve gelecek zaman fiili 'помогу' ile kullanılır.",
+    "exp_az": "'Если' şərt bağlayıcısıdır ('əgər') və gələcək zaman feli 'помогу' ilə işlənir."
+  },
+  {
+    "language": "ru",
+    "level": "B2",
+    "prompt_en": "Несмотря на усталость, она продолжала работать.",
+    "prompt_tr": "Несмотря на усталость, она продолжала работать.",
+    "prompt_az": "Несмотря на усталость, она продолжала работать.",
+    "options_en": [
+      "She went to sleep because she was tired.",
+      "Despite her tiredness, she kept working.",
+      "She did not want to work."
+    ],
+    "options_tr": [
+      "Yorgun olduğu için uyudu.",
+      "Yorgunluğuna rağmen çalışmaya devam etti.",
+      "Çalışmak istemiyordu."
+    ],
+    "options_az": [
+      "O yorğun olduğu üçün yatdı.",
+      "Yorğun olmasına baxmayaraq, o işləməyə davam edirdi.",
+      "O işləmək istəmirdi."
+    ],
+    "correct_en": "Despite her tiredness, she kept working.",
+    "correct_tr": "Yorgunluğuna rağmen çalışmaya devam etti.",
+    "correct_az": "Yorğun olmasına baxmayaraq, o işləməyə davam edirdi.",
+    "exp_en": "'Несмотря на' means 'despite / in spite of' and takes the accusative case.",
+    "exp_tr": "'Несмотря на' '-e rağmen' anlamına gelir ve belirtme (accusative) hali alır.",
+    "exp_az": "'Несмотря на' 'baxmayaraq' mənasını verir və təsirlik hal tələb edir."
+  },
+  {
+    "language": "ru",
+    "level": "B2",
+    "prompt_en": "Я привык самостоятельно принимать решения.",
+    "prompt_tr": "Я привык самостоятельно принимать решения.",
+    "prompt_az": "Я привык самостоятельно принимать решения.",
+    "options_en": [
+      "I wait for others' decisions.",
+      "I am used to making decisions independently.",
+      "I am afraid of making decisions."
+    ],
+    "options_tr": [
+      "Başkalarının kararlarını beklerim.",
+      "Bağımsız olarak karar vermeye alışkınım.",
+      "Karar vermekten korkarım."
+    ],
+    "options_az": [
+      "Mən başqalarının qərarlarını gözləyirəm.",
+      "Mən müstəqil qərarlar verməyə alışmışam.",
+      "Mən qərar verməkdən qorxuram."
+    ],
+    "correct_en": "I am used to making decisions independently.",
+    "correct_tr": "Bağımsız olarak karar vermeye alışkınım.",
+    "correct_az": "Mən müstəqil qərarlar verməyə alışmışam.",
+    "exp_en": "'Привык' means 'got used to' and 'самостоятельно' means 'independently / on one's own'.",
+    "exp_tr": "'Привык' 'alıştım', 'самостоятельно' ise 'kendi başına/bağımsız' demektir.",
+    "exp_az": "'Привык' 'alışmışam', 'самостоятельно' isə 'müstəqil şəkildə' deməkdir."
+  },
+  {
+    "language": "ru",
+    "level": "C1",
+    "prompt_en": "Он не столько стремился к успеху, сколько боялся не оправдать ожиданий окружающих.",
+    "prompt_tr": "Он не столько стремился к успеху, сколько боялся не оправдать ожиданий окружающих.",
+    "prompt_az": "Он не столько стремился к успеху, сколько боялся не оправдать ожиданий окружающих.",
+    "options_en": [
+      "He only wanted to achieve success.",
+      "He was helping the people around him.",
+      "Rather than striving for success, he feared failing others' expectations."
+    ],
+    "options_tr": [
+      "Sadece başarı kazanmak istiyordu.",
+      "Çevresindeki insanlara yardım ediyordu.",
+      "Başarıya koşmaktan çok, çevresindekilerin beklentilerini boşa çıkarmaktan korkuyordu."
+    ],
+    "options_az": [
+      "O, yalnız uğur qazanmaq istəyirdi.",
+      "O, ətrafındakı insanlara kömək edirdi.",
+      "O, uğurdan çox, başqalarının gözləntilərini doğrultmamaqdan qorxurdu."
+    ],
+    "correct_en": "Rather than striving for success, he feared failing others' expectations.",
+    "correct_tr": "Başarıya koşmaktan çok, çevresindekilerin beklentilerini boşa çıkarmaktan korkuyordu.",
+    "correct_az": "O, uğurdan çox, başqalarının gözləntilərini doğrultmamaqdan qorxurdu.",
+    "exp_en": "'Не столько..., сколько...' means 'not so much... as...'.",
+    "exp_tr": "'Не столько..., сколько...' '...dan çok, ...' karşılaştırma kalıbıdır.",
+    "exp_az": "'Не столько..., сколько...' 'nəinki..., daha çox...' müqayisə quruluşudur."
+  },
+  {
+    "language": "ru",
+    "level": "C1",
+    "prompt_en": "Подобное решение может иметь непредвиденные последствия.",
+    "prompt_tr": "Подобное решение может иметь непредвиденные последствия.",
+    "prompt_az": "Подобное решение может иметь непредвиденные последствия.",
+    "options_en": [
+      "This decision will have no consequences.",
+      "Such a decision may have unforeseen consequences.",
+      "This decision was made in advance."
+    ],
+    "options_tr": [
+      "Bu kararın hiçbir sonucu olmayacak.",
+      "Böyle bir kararın öngörülemeyen sonuçları olabilir.",
+      "Bu karar önceden alınmıştır."
+    ],
+    "options_az": [
+      "Bu qərarın heç bir nəticəsi olmayacaq.",
+      "Belə bir qərarın gözlənilməz nəticələri ola bilər.",
+      "Bu qərar əvvəlcədən qəbul edilib."
+    ],
+    "correct_en": "Such a decision may have unforeseen consequences.",
+    "correct_tr": "Böyle bir kararın öngörülemeyen sonuçları olabilir.",
+    "correct_az": "Belə bir qərarın gözlənilməz nəticələri ola bilər.",
+    "exp_en": "'Непредвиденные последствия' translates as 'unforeseen consequences'.",
+    "exp_tr": "'Непредвиденные последствия' 'öngörülemeyen sonuçlar' anlamına gelir.",
+    "exp_az": "'Непредвиденные последствия' 'gözlənilməz nəticələr' deməkdir."
+  },
+  {
+    "language": "ru",
+    "level": "C2",
+    "prompt_en": "Чем глубже человек осознаёт собственные заблуждения, тем меньше он склонен навязывать своё мнение другим.",
+    "prompt_tr": "Чем глубже человек осознаёт собственные заблуждения, тем меньше он склонен навязывать своё мнение другим.",
+    "prompt_az": "Чем глубже человек осознаёт собственные заблуждения, тем меньше он склонен навязывать своё мнение другим.",
+    "options_en": [
+      "The more a person recognizes their own misconceptions, the less inclined they are to impose their opinion on others.",
+      "A person always believes their own view is right.",
+      "A person refuses to listen to others' opinions."
+    ],
+    "options_tr": [
+      "İnsan kendi yanılgılarını ne kadar derinden fark ederse, fikrini başkalarına dayatmaya o kadar az eğilimli olur.",
+      "İnsan her zaman kendi fikrinin doğru olduğunu düşünür.",
+      "İnsan başkalarının fikrini duymak istemez."
+    ],
+    "options_az": [
+      "İnsan öz səhvlərini anladıqca başqalarına fikrini zorla qəbul etdirməyə daha az meyilli olur.",
+      "İnsan həmişə öz fikrinin doğru olduğunu düşünür.",
+      "İnsan başqalarının fikirlərini eşitmək istəmir."
+    ],
+    "correct_en": "The more a person recognizes their own misconceptions, the less inclined they are to impose their opinion on others.",
+    "correct_tr": "İnsan kendi yanılgılarını ne kadar derinden fark ederse, fikrini başkalarına dayatmaya o kadar az eğilimli olur.",
+    "correct_az": "İnsan öz səhvlərini anladıqca başqalarına fikrini zorla qəbul etdirməyə daha az meyilli olur.",
+    "exp_en": "'Чем..., тем...' expresses proportional correlation ('the more..., the less...').",
+    "exp_tr": "'Чем..., тем...' 'ne kadar..., o kadar...' orantı kalıbıdır.",
+    "exp_az": "'Чем..., тем...' 'nə qədər..., bir o qədər...' nisbət quruluşudur."
+  },
+  {
+    "language": "ru",
+    "level": "C2",
+    "prompt_en": "Истинная ценность знания проявляется не в объёме усвоенной информации, а в способности критически её осмысливать и применять.",
+    "prompt_tr": "Истинная ценность знания проявляется не в объёме усвоенной информации, а в способности критически её осмысливать и применять.",
+    "prompt_az": "Истинная ценность знания проявляется не в объёме усвоенной информации, а в способности критически её осмысливать и применять.",
+    "options_en": [
+      "Knowledge is merely memorizing large amounts of data.",
+      "The value of knowledge is measured only by exam scores.",
+      "The true value of knowledge lies in the ability to critically comprehend and apply information."
+    ],
+    "options_tr": [
+      "Bilgi yalnızca çok miktarda veriyi ezberlemektir.",
+      "Bilginin değeri yalnızca sınav sonuçlarıyla ölçülür.",
+      "Bilginin gerçek değeri bilgiyi eleştirel biçimde kavrayıp uygulama yeteneğinde ortaya çıkar."
+    ],
+    "options_az": [
+      "Bilik yalnız çoxlu məlumat əzbərləməkdir.",
+      "Biliyin dəyəri yalnız imtahan nəticələri ilə ölçülür.",
+      "Biliyin dəyəri məlumatı tənqidi dərk etmək və tətbiq etmək bacarığındadır."
+    ],
+    "correct_en": "The true value of knowledge lies in the ability to critically comprehend and apply information.",
+    "correct_tr": "Bilginin gerçek değeri bilgiyi eleştirel biçimde kavrayıp uygulama yeteneğinde ortaya çıkar.",
+    "correct_az": "Biliyin dəyəri məlumatı tənqidi dərk etmək və tətbiq etmək bacarığındadır.",
+    "exp_en": "'Не в..., а в...' contrasts superficial volume with critical application.",
+    "exp_tr": "'Не в..., а в...' '...da değil, ...da' karşıtlığını vurgular.",
+    "exp_az": "'Не в..., а в...' quruluşu iki anlayışı qarşılaşdırır."
+  },
+  {
+    "language": "ja",
+    "level": "A2",
+    "prompt_en": "こんにちは。 (Konnichiwa.)",
+    "prompt_tr": "こんにちは。 (Konnichiwa.)",
+    "prompt_az": "こんにちは。 (Konnichiwa.)",
+    "options_en": [
+      "Thank you.",
+      "Hello.",
+      "Good night."
+    ],
+    "options_tr": [
+      "Teşekkürler.",
+      "Merhaba.",
+      "İyi geceler."
+    ],
+    "options_az": [
+      "Sağ ol.",
+      "Salam.",
+      "Gecən xeyrə."
+    ],
+    "correct_en": "Hello.",
+    "correct_tr": "Merhaba.",
+    "correct_az": "Salam.",
+    "exp_en": "'こんにちは' (Konnichiwa) is the standard daytime greeting ('Hello / Good afternoon').",
+    "exp_tr": "'こんにちは' (Konnichiwa) gündüz kullanılan standart selamlamadır ('Merhaba').",
+    "exp_az": "'こんにちは' (Konnichiwa) gündüz işlədilən standart salamlaşmadır ('Salam')."
+  },
+  {
+    "language": "ja",
+    "level": "A2",
+    "prompt_en": "私は毎朝コーヒーを飲みます。 (Watashi wa maiasa kōhī o nomimasu.)",
+    "prompt_tr": "私は毎朝コーヒーを飲みます。 (Watashi wa maiasa kōhī o nomimasu.)",
+    "prompt_az": "私は毎朝コーヒーを飲みます。 (Watashi wa maiasa kōhī o nomimasu.)",
+    "options_en": [
+      "I drink coffee every morning.",
+      "I drink tea every evening.",
+      "I do not buy coffee."
+    ],
+    "options_tr": [
+      "Her sabah kahve içerim.",
+      "Her akşam çay içerim.",
+      "Kahve almam."
+    ],
+    "options_az": [
+      "Mən hər səhər qəhvə içirəm.",
+      "Mən hər axşam çay içirəm.",
+      "Mən qəhvə almıram."
+    ],
+    "correct_en": "I drink coffee every morning.",
+    "correct_tr": "Her sabah kahve içerim.",
+    "correct_az": "Mən hər səhər qəhvə içirəm.",
+    "exp_en": "'毎朝' (maiasa) means 'every morning' and '飲みます' (nomimasu) means 'drink'.",
+    "exp_tr": "'毎朝' (maiasa) 'her sabah', '飲みます' (nomimasu) ise 'içerim' demektir.",
+    "exp_az": "'毎朝' (maiasa) 'hər səhər', '飲みます' (nomimasu) isə 'içirəm' deməkdir."
+  },
+  {
+    "language": "ja",
+    "level": "B1",
+    "prompt_en": "昨日は雨が降ったので、家にいました。 (Kinō wa ame ga futta node, ie ni imashita.)",
+    "prompt_tr": "昨日は雨が降ったので、家にいました。 (Kinō wa ame ga futta node, ie ni imashita.)",
+    "prompt_az": "昨日は雨が降ったので、家にいました。 (Kinō wa ame ga futta node, ie ni imashita.)",
+    "options_en": [
+      "I went for a walk because it was sunny yesterday.",
+      "I stayed home yesterday because it rained.",
+      "I will go home today."
+    ],
+    "options_tr": [
+      "Dün güneşli olduğu için gezdim.",
+      "Dün yağmur yağdığı için evde kaldım.",
+      "Bugün eve gideceğim."
+    ],
+    "options_az": [
+      "Dünən günəşli olduğu üçün gəzdim.",
+      "Dünən yağış yağdığı üçün evdə qaldım.",
+      "Bu gün evə gedəcəyəm."
+    ],
+    "correct_en": "I stayed home yesterday because it rained.",
+    "correct_tr": "Dün yağmur yağdığı için evde kaldım.",
+    "correct_az": "Dünən yağış yağdığı üçün evdə qaldım.",
+    "exp_en": "'ので' (node) expresses cause/reason ('because / so').",
+    "exp_tr": "'ので' (node) neden-sonuç bildirir ('-dığı için').",
+    "exp_az": "'ので' (node) səbəb bildirir ('-dığı üçün')."
+  },
+  {
+    "language": "ja",
+    "level": "B1",
+    "prompt_en": "時間があれば、日本へ旅行したいです。 (Jikan ga areba, Nihon e ryokō shitai desu.)",
+    "prompt_tr": "時間があれば、日本へ旅行したいです。 (Jikan ga areba, Nihon e ryokō shitai desu.)",
+    "prompt_az": "時間があれば、日本へ旅行したいです。 (Jikan ga areba, Nihon e ryokō shitai desu.)",
+    "options_en": [
+      "If I have time, I want to travel to Japan.",
+      "I do not want to live in Japan.",
+      "I am already in Japan."
+    ],
+    "options_tr": [
+      "Vaktim olursa Japonya'ya seyahat etmek istiyorum.",
+      "Japonya'da yaşamak istemiyorum.",
+      "Zaten Japonya'dayım."
+    ],
+    "options_az": [
+      "Vaxtım olsa, Yaponiyaya səyahət etmək istəyirəm.",
+      "Yaponiyada yaşamaq istəmirəm.",
+      "Mən artıq Yaponiyadayam."
+    ],
+    "correct_en": "If I have time, I want to travel to Japan.",
+    "correct_tr": "Vaktim olursa Japonya'ya seyahat etmek istiyorum.",
+    "correct_az": "Vaxtım olsa, Yaponiyaya səyahət etmək istəyirəm.",
+    "exp_en": "'あれば' (areba) is the conditional '-ba' form of 'ある' ('if there is / if I have').",
+    "exp_tr": "'あれば' (areba) 'varsa/olursa' anlamına gelen koşul kipidir.",
+    "exp_az": "'あれば' (areba) 'varsa/olsa' mənasını verən şərt formasıdır."
+  },
+  {
+    "language": "ja",
+    "level": "B2",
+    "prompt_en": "忙しかったにもかかわらず、彼は最後まで手伝ってくれました。 (Isogashikatta ni mo kakawarazu, kare wa saigo made tetsudatte kuremashita.)",
+    "prompt_tr": "忙しかったにもかかわらず、彼は最後まで手伝ってくれました。 (Isogashikatta ni mo kakawarazu, kare wa saigo made tetsudatte kuremashita.)",
+    "prompt_az": "忙しかったにもかかわらず、彼は最後まで手伝ってくれました。 (Isogashikatta ni mo kakawarazu, kare wa saigo made tetsudatte kuremashita.)",
+    "options_en": [
+      "He didn't help because he was busy.",
+      "Despite being busy, he helped me until the end.",
+      "He asked for help."
+    ],
+    "options_tr": [
+      "Meşgul olduğu için yardım etmedi.",
+      "Meşgul olmasına rağmen sonuna kadar bana yardım etti.",
+      "Yardım istedi."
+    ],
+    "options_az": [
+      "O, məşğul olduğu üçün kömək etmədi.",
+      "Məşğul olmasına baxmayaraq, o, sona qədər mənə kömək etdi.",
+      "O, kömək istədi."
+    ],
+    "correct_en": "Despite being busy, he helped me until the end.",
+    "correct_tr": "Meşgul olmasına rağmen sonuna kadar bana yardım etti.",
+    "correct_az": "Məşğul olmasına baxmayaraq, o, sona qədər mənə kömək etdi.",
+    "exp_en": "'にもかかわらず' (ni mo kakawarazu) is a formal expression meaning 'despite / although'.",
+    "exp_tr": "'にもかかわらず' (ni mo kakawarazu) '-mesine rağmen' anlamında resmi bir bağlaçtır.",
+    "exp_az": "'にもかかわらず' (ni mo kakawarazu) 'baxmayaraq' mənasını verən rəsmi bağlayıcıdır."
+  },
+  {
+    "language": "ja",
+    "level": "B2",
+    "prompt_en": "この経験を通して、自分の考え方が大きく変わりました。 (Kono keiken o tōshite, jibun no kangaekata ga ōkiku kawarimashita.)",
+    "prompt_tr": "この経験を通して、自分の考え方が大きく変わりました。 (Kono keiken o tōshite, jibun no kangaekata ga ōkiku kawarimashita.)",
+    "prompt_az": "この経験を通して、自分の考え方が大きく変わりました。 (Kono keiken o tōshite, jibun no kangaekata ga ōkiku kawarimashita.)",
+    "options_en": [
+      "This experience taught me nothing.",
+      "Through this experience, my way of thinking changed greatly.",
+      "I forgot this experience."
+    ],
+    "options_tr": [
+      "Bu deneyim bana hiçbir şey öğretmedi.",
+      "Bu deneyim aracılığıyla düşünce tarzım büyük ölçüde değişti.",
+      "Bu deneyimi unuttum."
+    ],
+    "options_az": [
+      "Bu təcrübə mənə heç nə öyrətmədi.",
+      "Bu təcrübə vasitəsilə düşüncə tərzim xeyli dəyişdi.",
+      "Mən bu təcrübəni unutdum."
+    ],
+    "correct_en": "Through this experience, my way of thinking changed greatly.",
+    "correct_tr": "Bu deneyim aracılığıyla düşünce tarzım büyük ölçüde değişti.",
+    "correct_az": "Bu təcrübə vasitəsilə düşüncə tərzim xeyli dəyişdi.",
+    "exp_en": "'〜を通して' (o tōshite) means 'through / by means of'.",
+    "exp_tr": "'〜を通して' (o tōshite) 'aracılığıyla / vasıtasıyla' demektir.",
+    "exp_az": "'〜を通して' (o tōshite) 'vasitəsilə' deməkdir."
+  },
+  {
+    "language": "ja",
+    "level": "C1",
+    "prompt_en": "彼は成功そのものよりも、そこに至る過程を大切にしている。 (Kare wa seikō sono mono yori mo, soko ni itaru katei o taisetsu ni shite iru.)",
+    "prompt_tr": "彼は成功そのものよりも、そこに至る過程を大切にしている。 (Kare wa seikō sono mono yori mo, soko ni itaru katei o taisetsu ni shite iru.)",
+    "prompt_az": "彼は成功そのものよりも、そこに至る過程を大切にしている。 (Kare wa seikō sono mono yori mo, soko ni itaru katei o taisetsu ni shite iru.)",
+    "options_en": [
+      "He cares only about the outcome.",
+      "He does not want to succeed.",
+      "He values the process leading to success even more than success itself."
+    ],
+    "options_tr": [
+      "Yalnızca sonuca önem veriyor.",
+      "Başarı kazanmak istemiyor.",
+      "Başarının kendisinden çok, ona giden süreci değerli buluyor."
+    ],
+    "options_az": [
+      "O, yalnız nəticəyə əhəmiyyət verir.",
+      "O, uğur qazanmaq istəmir.",
+      "O, nəticədən çox, uğura aparan prosesi dəyərli hesab edir."
+    ],
+    "correct_en": "He values the process leading to success even more than success itself.",
+    "correct_tr": "Başarının kendisinden çok, ona giden süreci değerli buluyor.",
+    "correct_az": "O, nəticədən çox, uğura aparan prosesi dəyərli hesab edir.",
+    "exp_en": "'〜よりも' (yori mo) highlights comparison ('rather than / more than').",
+    "exp_tr": "'〜よりも' (yori mo) '...dan çok' karşılaştırmasını kurar.",
+    "exp_az": "'〜よりも' (yori mo) '...dan daha çox' müqayisəsini bildirir."
+  },
+  {
+    "language": "ja",
+    "level": "C1",
+    "prompt_en": "表面的な情報だけで物事を判断するのは危険だ。 (Hyōmenteki na jōhō dake de monogoto o handan suru no wa kiken da.)",
+    "prompt_tr": "表面的な情報だけで物事を判断するのは危険だ。 (Hyōmenteki na jōhō dake de monogoto o handan suru no wa kiken da.)",
+    "prompt_az": "表面的な情報だけで物事を判断するのは危険だ。 (Hyōmenteki na jōhō dake de monogoto o handan suru no wa kiken da.)",
+    "options_en": [
+      "Superficial information is always enough.",
+      "Judging things based solely on superficial information is dangerous.",
+      "Gathering information is not important."
+    ],
+    "options_tr": [
+      "Yüzeysel bilgiler her zaman yeterlidir.",
+      "Olayları yalnızca yüzeysel bilgilere göre yargılamak tehlikelidir.",
+      "Bilgi toplamak önemli değildir."
+    ],
+    "options_az": [
+      "Səthi məlumatlar həmişə kifayətdir.",
+      "Hadisələri yalnız səthi məlumatlara əsasən qiymətləndirmək təhlükəlidir.",
+      "Məlumat toplamaq vacib deyil."
+    ],
+    "correct_en": "Judging things based solely on superficial information is dangerous.",
+    "correct_tr": "Olayları yalnızca yüzeysel bilgilere göre yargılamak tehlikelidir.",
+    "correct_az": "Hadisələri yalnız səthi məlumatlara əsasən qiymətləndirmək təhlükəlidir.",
+    "exp_en": "'表面的な' (hyōmenteki na) means 'superficial' and '判断する' means 'to judge'.",
+    "exp_tr": "'表面的な' (hyōmenteki na) 'yüzeysel', '判断する' ise 'yargılamak' demektir.",
+    "exp_az": "'表面的な' (hyōmenteki na) 'səthi', '判断する' isə 'qiymətləndirmək/hökm vermək' deməkdir."
+  },
+  {
+    "language": "ja",
+    "level": "C2",
+    "prompt_en": "いかに優れた計画であっても、実行に移さなければ何の意味もない。 (Ikani sugureta keikaku de atte mo, jikkō ni utsusanakereba nan no imi mo nai.)",
+    "prompt_tr": "いかに優れた計画であっても、実行に移さなければ何の意味もない。 (Ikani sugureta keikaku de atte mo, jikkō ni utsusanakereba nan no imi mo nai.)",
+    "prompt_az": "いかに優れた計画であっても、実行に移さなければ何の意味もない。 (Ikani sugureta keikaku de atte mo, jikkō ni utsusanakereba nan no imi mo nai.)",
+    "options_en": [
+      "A great plan does not need to be executed.",
+      "Plans always bring success.",
+      "No matter how excellent a plan is, it means nothing unless put into action."
+    ],
+    "options_tr": [
+      "Mükemmel bir planın uygulanmasına gerek yoktur.",
+      "Planlar her zaman başarı getirir.",
+      "Ne kadar mükemmel bir plan olursa olsun, uygulamaya geçirilmezse hiçbir anlamı yoktur."
+    ],
+    "options_az": [
+      "Mükəmməl planın həyata keçirilməsinə ehtiyac yoxdur.",
+      "Planlar həmişə uğur gətirir.",
+      "Nə qədər yaxşı plan olsa da, həyata keçirilməsə, mənası yoxdur."
+    ],
+    "correct_en": "No matter how excellent a plan is, it means nothing unless put into action.",
+    "correct_tr": "Ne kadar mükemmel bir plan olursa olsun, uygulamaya geçirilmezse hiçbir anlamı yoktur.",
+    "correct_az": "Nə qədər yaxşı plan olsa da, həyata keçirilməsə, mənası yoxdur.",
+    "exp_en": "'いかに〜であっても' is an advanced concessive structure ('no matter how...').",
+    "exp_tr": "'いかに〜であっても' 'ne kadar ... olursa olsun' anlamında ileri düzey bir kalıptır.",
+    "exp_az": "'いかに〜であっても' 'nə qədər ... olsa da' mənasını verən yüksək səviyyəli quruluşdur."
+  },
+  {
+    "language": "ja",
+    "level": "C2",
+    "prompt_en": "人間の価値は、どれほど多くを所有しているかではなく、何を他者と分かち合えるかによって測られる。 (Ningen no kachi wa, dore hodo ōku o shoyū shite iru ka de wa naku, nani o tasha to wakachiaeru ka ni yotte hakarareru.)",
+    "prompt_tr": "人間の価値は、どれほど多くを所有しているかではなく、何を他者と分かち合えるかによって測られる。 (Ningen no kachi wa, dore hodo ōku o shoyū shite iru ka de wa naku, nani o tasha to wakachiaeru ka ni yotte hakarareru.)",
+    "prompt_az": "人間の価値は、どれほど多くを所有しているかではなく、何を他者と分かち合えるかによって測られる。 (Ningen no kachi wa, dore hodo ōku o shoyū shite iru ka de wa naku, nani o tasha to wakachiaeru ka ni yotte hakarareru.)",
+    "options_en": [
+      "A person's worth is measured by how much they own.",
+      "A person's worth is measured by how distant they are from others.",
+      "A person's worth is measured not by how much they own, but by what they can share with others."
+    ],
+    "options_tr": [
+      "İnsanın değeri sahip olduğu eşyaların sayısıyla ölçülür.",
+      "İnsanın değeri başkalarından ne kadar uzak olduğuyla ölçülür.",
+      "İnsanın değeri ne kadar çok şeye sahip olduğuyla değil, başkalarıyla neyi paylaşabildiğiyle ölçülür."
+    ],
+    "options_az": [
+      "İnsanın dəyəri sahib olduğu əşyaların sayı ilə ölçülür.",
+      "İnsanın dəyəri başqalarından nə qədər uzaq olması ilə ölçülür.",
+      "İnsanın dəyəri başqaları ilə nəyi bölüşə bilməsi ilə ölçülür."
+    ],
+    "correct_en": "A person's worth is measured not by how much they own, but by what they can share with others.",
+    "correct_tr": "İnsanın değeri ne kadar çok şeye sahip olduğuyla değil, başkalarıyla neyi paylaşabildiğiyle ölçülür.",
+    "correct_az": "İnsanın dəyəri başqaları ilə nəyi bölüşə bilməsi ilə ölçülür.",
+    "exp_en": "'〜ではなく、〜によって' contrasts two criteria ('not by..., but by...').",
+    "exp_tr": "'〜ではなく、〜によって' '...ile değil, ...aracılığıyla' karşıtlığını kurar.",
+    "exp_az": "'〜ではなく、〜によって' '...ilə deyil, ...vasitəsilə' qarşılaşdırmasını bildirir."
+  },
+  {
+    "language": "it",
+    "level": "A2",
+    "prompt_en": "Ciao! Come stai?",
+    "prompt_tr": "Ciao! Come stai?",
+    "prompt_az": "Ciao! Come stai?",
+    "options_en": [
+      "Hi! How are you?",
+      "What is your name?",
+      "Where do you live?"
+    ],
+    "options_tr": [
+      "Selam! Nasılsın?",
+      "Adın ne?",
+      "Nerede yaşıyorsun?"
+    ],
+    "options_az": [
+      "Salam! Necəsən?",
+      "Adın nədir?",
+      "Harada yaşayırsan?"
+    ],
+    "correct_en": "Hi! How are you?",
+    "correct_tr": "Selam! Nasılsın?",
+    "correct_az": "Salam! Necəsən?",
+    "exp_en": "'Ciao! Come stai?' is the standard informal Italian greeting ('Hi! How are you?').",
+    "exp_tr": "'Ciao! Come stai?' İtalyancada samimi 'Selam! Nasılsın?' ifadesidir.",
+    "exp_az": "'Ciao! Come stai?' italyan dilində 'Salam! Necəsən?' deməkdir."
+  },
+  {
+    "language": "it",
+    "level": "A2",
+    "prompt_en": "Ogni mattina faccio colazione alle sette.",
+    "prompt_tr": "Ogni mattina faccio colazione alle sette.",
+    "prompt_az": "Ogni mattina faccio colazione alle sette.",
+    "options_en": [
+      "I have dinner every evening at 7.",
+      "I have breakfast every morning at 7.",
+      "I go to sleep at 7."
+    ],
+    "options_tr": [
+      "Her akşam saat 7'de yemek yerim.",
+      "Her sabah saat 7'de kahvaltı yaparım.",
+      "Saat 7'de uyurum."
+    ],
+    "options_az": [
+      "Mən hər axşam saat 7-də yemək yeyirəm.",
+      "Mən hər səhər saat 7-də səhər yeməyi yeyirəm.",
+      "Mən saat 7-də yatıram."
+    ],
+    "correct_en": "I have breakfast every morning at 7.",
+    "correct_tr": "Her sabah saat 7'de kahvaltı yaparım.",
+    "correct_az": "Mən hər səhər saat 7-də səhər yeməyi yeyirəm.",
+    "exp_en": "'Fare colazione' means 'to have breakfast' and 'alle sette' means 'at seven'.",
+    "exp_tr": "'Fare colazione' 'kahvaltı yapmak', 'alle sette' ise 'saat yedide' demektir.",
+    "exp_az": "'Fare colazione' 'səhər yeməyi yemək', 'alle sette' isə 'saat yeddidə' deməkdir."
+  },
+  {
+    "language": "it",
+    "level": "B1",
+    "prompt_en": "Ieri sono rimasto a casa perché pioveva.",
+    "prompt_tr": "Ieri sono rimasto a casa perché pioveva.",
+    "prompt_az": "Ieri sono rimasto a casa perché pioveva.",
+    "options_en": [
+      "I walked yesterday because it was sunny.",
+      "I stayed home yesterday because it was raining.",
+      "I will stay home today."
+    ],
+    "options_tr": [
+      "Dün güneşli olduğu için gezdim.",
+      "Dün yağmur yağdığı için evde kaldım.",
+      "Bugün evde kalacağım."
+    ],
+    "options_az": [
+      "Dünən günəşli olduğu üçün gəzdim.",
+      "Dünən yağış yağdığı üçün evdə qaldım.",
+      "Bu gün evdə qalacağam."
+    ],
+    "correct_en": "I stayed home yesterday because it was raining.",
+    "correct_tr": "Dün yağmur yağdığı için evde kaldım.",
+    "correct_az": "Dünən yağış yağdığı üçün evdə qaldım.",
+    "exp_en": "'Sono rimasto' (passato prossimo) expresses the completed action and 'pioveva' (imperfetto) describes the background weather.",
+    "exp_tr": "'Sono rimasto' tamamlanmış eylemi, 'pioveva' ise geçmişteki hava durumunu anlatır.",
+    "exp_az": "'Sono rimasto' bitmiş hərəkəti, 'pioveva' isə keçmişdə davam edən hava şəraitini bildirir."
+  },
+  {
+    "language": "it",
+    "level": "B1",
+    "prompt_en": "Se avessi più tempo, imparerei un'altra lingua.",
+    "prompt_tr": "Se avessi più tempo, imparerei un'altra lingua.",
+    "prompt_az": "Se avessi più tempo, imparerei un'altra lingua.",
+    "options_en": [
+      "If I had more time, I would learn another language.",
+      "I do not want to learn a language.",
+      "I have already learned another language."
+    ],
+    "options_tr": [
+      "Daha fazla vaktim olsaydı başka bir dil öğrenirdim.",
+      "Dil öğrenmek istemiyorum.",
+      "Zaten başka bir dil öğrendim."
+    ],
+    "options_az": [
+      "Daha çox vaxtım olsaydı, başqa bir dil öyrənərdim.",
+      "Mən dil öyrənmək istəmirəm.",
+      "Mən artıq başqa dil öyrənmişəm."
+    ],
+    "correct_en": "If I had more time, I would learn another language.",
+    "correct_tr": "Daha fazla vaktim olsaydı başka bir dil öğrenirdim.",
+    "correct_az": "Daha çox vaxtım olsaydı, başqa bir dil öyrənərdim.",
+    "exp_en": "The second conditional ('se + congiuntivo imperfetto, condizionale presente') expresses a hypothetical situation.",
+    "exp_tr": "'Se + congiuntivo imperfetto, condizionale presente' varsayımsal koşul cümlesidir.",
+    "exp_az": "'Se + congiuntivo imperfetto, condizionale presente' fərziyyə bildirən şərt cümləsidir."
+  },
+  {
+    "language": "it",
+    "level": "B2",
+    "prompt_en": "Nonostante fosse stanco, continuò a lavorare.",
+    "prompt_tr": "Nonostante fosse stanco, continuò a lavorare.",
+    "prompt_az": "Nonostante fosse stanco, continuò a lavorare.",
+    "options_en": [
+      "He went to sleep because he was tired.",
+      "Although he was tired, he continued working.",
+      "He refused to work."
+    ],
+    "options_tr": [
+      "Yorgun olduğu için uyudu.",
+      "Yorgun olmasına rağmen çalışmaya devam etti.",
+      "Çalışmayı reddetti."
+    ],
+    "options_az": [
+      "O, yorğun olduğu üçün yatdı.",
+      "Yorğun olmasına baxmayaraq, işləməyə davam etdi.",
+      "O, işdən imtina etdi."
+    ],
+    "correct_en": "Although he was tired, he continued working.",
+    "correct_tr": "Yorgun olmasına rağmen çalışmaya devam etti.",
+    "correct_az": "Yorğun olmasına baxmayaraq, işləməyə davam etdi.",
+    "exp_en": "'Nonostante' ('although / despite') requires the subjunctive mood ('fosse').",
+    "exp_tr": "'Nonostante' ('-mesine rağmen') bağlacı istek/dilek kipi ('fosse') ile kullanılır.",
+    "exp_az": "'Nonostante' ('baxmayaraq') bağlayıcısı şərt/istək forması ('fosse') tələb edir."
+  },
+  {
+    "language": "it",
+    "level": "B2",
+    "prompt_en": "Avrei preferito che mi avessi avvisato prima.",
+    "prompt_tr": "Avrei preferito che mi avessi avvisato prima.",
+    "prompt_az": "Avrei preferito che mi avessi avvisato prima.",
+    "options_en": [
+      "I had informed you in advance.",
+      "I would have preferred that you had notified me earlier.",
+      "I was not expecting any notice."
+    ],
+    "options_tr": [
+      "Sana önceden haber vermiştim.",
+      "Keşke bana önceden haber verseydin.",
+      "Haber beklemiyordum."
+    ],
+    "options_az": [
+      "Mən sənə əvvəlcədən xəbər vermişdim.",
+      "Kaş mənə əvvəlcədən xəbər verəydin.",
+      "Mən xəbər gözləmirdim."
+    ],
+    "correct_en": "I would have preferred that you had notified me earlier.",
+    "correct_tr": "Keşke bana önceden haber verseydin.",
+    "correct_az": "Kaş mənə əvvəlcədən xəbər verəydin.",
+    "exp_en": "'Avrei preferito che + congiuntivo trapassato' expresses a past regret or unfulfilled preference.",
+    "exp_tr": "'Avrei preferito che + congiuntivo trapassato' geçmişe yönelik keşke/tercih bildirir.",
+    "exp_az": "'Avrei preferito che + congiuntivo trapassato' keçmişə aid təəssüf və ya arzu bildirir."
+  },
+  {
+    "language": "it",
+    "level": "C1",
+    "prompt_en": "Non è tanto la quantità di informazioni che conta, quanto la capacità di comprenderle.",
+    "prompt_tr": "Non è tanto la quantità di informazioni che conta, quanto la capacità di comprenderle.",
+    "prompt_az": "Non è tanto la quantità di informazioni che conta, quanto la capacità di comprenderle.",
+    "options_en": [
+      "What matters is the sheer amount of information.",
+      "What matters is not so much the quantity of information as the ability to understand it.",
+      "Understanding information is unimportant."
+    ],
+    "options_tr": [
+      "Önemli olan bilginin çokluğudur.",
+      "Önemli olan bilginin miktarından ziyade onu anlama becerisidir.",
+      "Bilgiyi anlamak önemli değildir."
+    ],
+    "options_az": [
+      "Əsas olan məlumatların çoxluğudur.",
+      "Əsas olan məlumatları anlamaq bacarığıdır.",
+      "Məlumatları anlamaq vacib deyil."
+    ],
+    "correct_en": "What matters is not so much the quantity of information as the ability to understand it.",
+    "correct_tr": "Önemli olan bilginin miktarından ziyade onu anlama becerisidir.",
+    "correct_az": "Əsas olan məlumatları anlamaq bacarığıdır.",
+    "exp_en": "'Non tanto..., quanto...' compares two elements ('not so much..., as...').",
+    "exp_tr": "'Non tanto..., quanto...' '...dan ziyade, ...' karşılaştırması yapar.",
+    "exp_az": "'Non tanto..., quanto...' 'nəinki..., daha çox...' müqayisəsini yaradır."
+  },
+  {
+    "language": "it",
+    "level": "C1",
+    "prompt_en": "Per quanto una soluzione possa sembrare efficace, è necessario valutarne anche le conseguenze a lungo termine.",
+    "prompt_tr": "Per quanto una soluzione possa sembrare efficace, è necessario valutarne anche le conseguenze a lungo termine.",
+    "prompt_az": "Per quanto una soluzione possa sembrare efficace, è necessario valutarne anche le conseguenze a lungo termine.",
+    "options_en": [
+      "There is no need to test seemingly effective solutions.",
+      "Only short-term results matter.",
+      "However effective a solution may seem, its long-term consequences must also be evaluated."
+    ],
+    "options_tr": [
+      "Etkili görünen çözümleri kontrol etmeye gerek yoktur.",
+      "Yalnızca kısa vadeli sonuçlar önemlidir.",
+      "Bir çözüm ne kadar etkili görünürse görünsün, uzun vadeli sonuçlarını da değerlendirmek gerekir."
+    ],
+    "options_az": [
+      "Effektiv görünən həll yollarını yoxlamağa ehtiyac yoxdur.",
+      "Yalnız qısa müddətli nəticələr vacibdir.",
+      "Həll yolu effektiv görünsə belə, uzunmüddətli nəticələrini qiymətləndirmək lazımdır."
+    ],
+    "correct_en": "However effective a solution may seem, its long-term consequences must also be evaluated.",
+    "correct_tr": "Bir çözüm ne kadar etkili görünürse görünsün, uzun vadeli sonuçlarını da değerlendirmek gerekir.",
+    "correct_az": "Həll yolu effektiv görünsə belə, uzunmüddətli nəticələrini qiymətləndirmək lazımdır.",
+    "exp_en": "'Per quanto + congiuntivo' means 'however much / no matter how'.",
+    "exp_tr": "'Per quanto + congiuntivo' 'ne kadar ... olursa olsun' anlamındadır.",
+    "exp_az": "'Per quanto + congiuntivo' 'nə qədər ... olsa da' mənasını verir."
+  },
+  {
+    "language": "it",
+    "level": "C2",
+    "prompt_en": "Qualora emergessero ulteriori difficoltà, sarebbe opportuno riconsiderare l'intero progetto.",
+    "prompt_tr": "Qualora emergessero ulteriori difficoltà, sarebbe opportuno riconsiderare l'intero progetto.",
+    "prompt_az": "Qualora emergessero ulteriori difficoltà, sarebbe opportuno riconsiderare l'intero progetto.",
+    "options_en": [
+      "Should further difficulties arise, it would be advisable to reconsider the entire project.",
+      "The project has already been completely canceled.",
+      "Difficulties will have no effect on the project."
+    ],
+    "options_tr": [
+      "Ek zorluklar ortaya çıkarsa tüm projeyi yeniden gözden geçirmek yerinde olur.",
+      "Proje zaten tamamen iptal edildi.",
+      "Zorluklar projeyi hiç etkilemez."
+    ],
+    "options_az": [
+      "Əlavə çətinliklər yaransa, bütün layihəni yenidən nəzərdən keçirmək yaxşı olardı.",
+      "Layihə artıq tamamilə ləğv edilib.",
+      "Çətinliklər layihəyə heç təsir etməz."
+    ],
+    "correct_en": "Should further difficulties arise, it would be advisable to reconsider the entire project.",
+    "correct_tr": "Ek zorluklar ortaya çıkarsa tüm projeyi yeniden gözden geçirmek yerinde olur.",
+    "correct_az": "Əlavə çətinliklər yaransa, bütün layihəni yenidən nəzərdən keçirmək yaxşı olardı.",
+    "exp_en": "'Qualora' is a formal conditional conjunction ('in the event that') paired with imperfect subjunctive.",
+    "exp_tr": "'Qualora' resmi dilde 'şayet / olması halinde' anlamına gelir.",
+    "exp_az": "'Qualora' rəsmi üslubda 'əgər / yarandığı təqdirdə' mənasını verir."
+  },
+  {
+    "language": "it",
+    "level": "C2",
+    "prompt_en": "La validità di una teoria non risiede nella sua apparente coerenza, bensì nella possibilità di sottoporla a verifica attraverso evidenze indipendenti.",
+    "prompt_tr": "La validità di una teoria non risiede nella sua apparente coerenza, bensì nella possibilità di sottoporla a verifica attraverso evidenze indipendenti.",
+    "prompt_az": "La validità di una teoria non risiede nella sua apparente coerenza, bensì nella possibilità di sottoporla a verifica attraverso evidenze indipendenti.",
+    "options_en": [
+      "A theory is true merely because it sounds elegant.",
+      "Theories do not need to be tested.",
+      "The validity of a theory lies not in its apparent coherence, but in its testability through independent evidence."
+    ],
+    "options_tr": [
+      "Bir teori yalnızca kulağa hoş geldiği için doğrudur.",
+      "Teorilerin test edilmesine gerek yoktur.",
+      "Bir teorinin geçerliliği görünürdeki tutarlılığında değil, bağımsız kanıtlarla sınanabilmesinde yatar."
+    ],
+    "options_az": [
+      "Nəzəriyyə yalnız gözəl səsləndiyi üçün doğrudur.",
+      "Nəzəriyyələrin yoxlanılmasına ehtiyac yoxdur.",
+      "Nəzəriyyənin etibarlılığı müstəqil sübutlarla yoxlanıla bilməsindən asılıdır."
+    ],
+    "correct_en": "The validity of a theory lies not in its apparent coherence, but in its testability through independent evidence.",
+    "correct_tr": "Bir teorinin geçerliliği görünürdeki tutarlılığında değil, bağımsız kanıtlarla sınanabilmesinde yatar.",
+    "correct_az": "Nəzəriyyənin etibarlılığı müstəqil sübutlarla yoxlanıla bilməsindən asılıdır.",
+    "exp_en": "'Non..., bensì...' is an elevated formal contrast ('not..., rather/but...').",
+    "exp_tr": "'Non..., bensì...' edebi/resmi dilde '...değil, aksine...' karşıtlığı kurar.",
+    "exp_az": "'Non..., bensì...' yüksək üslubda '...deyil, əksinə...' qarşılaşdırmasıdır."
+  },
+  {
+    "language": "es",
+    "level": "A2",
+    "prompt_en": "¡Hola! ¿Cómo estás?",
+    "prompt_tr": "¡Hola! ¿Cómo estás?",
+    "prompt_az": "¡Hola! ¿Cómo estás?",
+    "options_en": [
+      "Hello! How are you?",
+      "What is your name?",
+      "Where are you going?"
+    ],
+    "options_tr": [
+      "Merhaba! Nasılsın?",
+      "Adın ne?",
+      "Nereye gidiyorsun?"
+    ],
+    "options_az": [
+      "Salam! Necəsən?",
+      "Adın nədir?",
+      "Haraya gedirsən?"
+    ],
+    "correct_en": "Hello! How are you?",
+    "correct_tr": "Merhaba! Nasılsın?",
+    "correct_az": "Salam! Necəsən?",
+    "exp_en": "'¡Hola! ¿Cómo estás?' is the standard informal greeting in Spanish ('Hello! How are you?').",
+    "exp_tr": "'¡Hola! ¿Cómo estás?' İspanyolcada 'Merhaba! Nasılsın?' demektir.",
+    "exp_az": "'¡Hola! ¿Cómo estás?' ispan dilində 'Salam! Necəsən?' deməkdir."
+  },
+  {
+    "language": "es",
+    "level": "A2",
+    "prompt_en": "Todos los días desayuno a las ocho.",
+    "prompt_tr": "Todos los días desayuno a las ocho.",
+    "prompt_az": "Todos los días desayuno a las ocho.",
+    "options_en": [
+      "I have breakfast every day at eight.",
+      "I go to sleep at eight.",
+      "I go to work every day at eight."
+    ],
+    "options_tr": [
+      "Her gün saat sekizde kahvaltı yaparım.",
+      "Saat sekizde uyurum.",
+      "Her gün saat sekizde işe giderim."
+    ],
+    "options_az": [
+      "Mən hər gün saat 8-də səhər yeməyi yeyirəm.",
+      "Mən saat 8-də yatıram.",
+      "Mən hər gün saat 8-də işə gedirəm."
+    ],
+    "correct_en": "I have breakfast every day at eight.",
+    "correct_tr": "Her gün saat sekizde kahvaltı yaparım.",
+    "correct_az": "Mən hər gün saat 8-də səhər yeməyi yeyirəm.",
+    "exp_en": "'Desayuno' comes from 'desayunar' (to have breakfast) and 'a las ocho' means 'at eight'.",
+    "exp_tr": "'Desayuno' 'kahvaltı yaparım', 'a las ocho' ise 'saat sekizde' anlamına gelir.",
+    "exp_az": "'Desayuno' 'səhər yeməyi yeyirəm', 'a las ocho' isə 'saat 8-də' deməkdir."
+  },
+  {
+    "language": "es",
+    "level": "B1",
+    "prompt_en": "Ayer no fui a clase porque estaba enfermo.",
+    "prompt_tr": "Ayer no fui a clase porque estaba enfermo.",
+    "prompt_az": "Ayer no fui a clase porque estaba enfermo.",
+    "options_en": [
+      "Yesterday I was late for class.",
+      "Yesterday I didn't go to class because I was sick.",
+      "Tomorrow I will go to class."
+    ],
+    "options_tr": [
+      "Dün derse geç kaldım.",
+      "Dün hasta olduğum için derse gitmedim.",
+      "Yarın derse gideceğim."
+    ],
+    "options_az": [
+      "Dünən dərsə gecikdim.",
+      "Dünən xəstə olduğum üçün dərsə getmədim.",
+      "Sabah dərsə gedəcəyəm."
+    ],
+    "correct_en": "Yesterday I didn't go to class because I was sick.",
+    "correct_tr": "Dün hasta olduğum için derse gitmedim.",
+    "correct_az": "Dünən xəstə olduğum üçün dərsə getmədim.",
+    "exp_en": "'Fui' (preterite) states the past action while 'estaba' (imperfect) describes the physical state.",
+    "exp_tr": "'Fui' geçmişteki eylemi, 'estaba' ise o sıradaki durumu anlatır.",
+    "exp_az": "'Fui' keçmişdə baş vermiş hərəkəti, 'estaba' isə həmin vaxtdakı vəziyyəti bildirir."
+  },
+  {
+    "language": "es",
+    "level": "B1",
+    "prompt_en": "Si tuviera más tiempo, aprendería otro idioma.",
+    "prompt_tr": "Si tuviera más tiempo, aprendería otro idioma.",
+    "prompt_az": "Si tuviera más tiempo, aprendería otro idioma.",
+    "options_en": [
+      "If I had more time, I would learn another language.",
+      "I do not want to learn another language.",
+      "I have already learned another language."
+    ],
+    "options_tr": [
+      "Daha fazla vaktim olsaydı başka bir dil öğrenirdim.",
+      "Başka bir dil öğrenmek istemiyorum.",
+      "Zaten başka bir dil öğrendim."
+    ],
+    "options_az": [
+      "Daha çox vaxtım olsaydı, başqa bir dil öyrənərdim.",
+      "Başqa dil öyrənmək istəmirəm.",
+      "Mən artıq başqa dil öyrənmişəm."
+    ],
+    "correct_en": "If I had more time, I would learn another language.",
+    "correct_tr": "Daha fazla vaktim olsaydı başka bir dil öğrenirdim.",
+    "correct_az": "Daha çox vaxtım olsaydı, başqa bir dil öyrənərdim.",
+    "exp_en": "'Si + imperfect subjunctive (tuviera), conditional (aprendería)' expresses a hypothetical present/future wish.",
+    "exp_tr": "'Si + imperfecto de subjuntivo (tuviera), condicional (aprendería)' varsayımsal koşul yapısıdır.",
+    "exp_az": "'Si + imperfecto de subjuntivo (tuviera), condicional (aprendería)' fərziyyə bildirən şərt cümləsidir."
+  },
+  {
+    "language": "es",
+    "level": "B2",
+    "prompt_en": "Aunque estaba cansada, decidió terminar el trabajo.",
+    "prompt_tr": "Aunque estaba cansada, decidió terminar el trabajo.",
+    "prompt_az": "Aunque estaba cansada, decidió terminar el trabajo.",
+    "options_en": [
+      "She left the work for tomorrow.",
+      "Although she was tired, she decided to finish the work.",
+      "She did not start the work."
+    ],
+    "options_tr": [
+      "İşi yarına bıraktı.",
+      "Yorgun olmasına rağmen işi bitirmeye karar verdi.",
+      "İşe başlamadı."
+    ],
+    "options_az": [
+      "O, işi sabaha saxladı.",
+      "Yorğun olmasına baxmayaraq, işi bitirməyə qərar verdi.",
+      "O, işə başlamadı."
+    ],
+    "correct_en": "Although she was tired, she decided to finish the work.",
+    "correct_tr": "Yorgun olmasına rağmen işi bitirmeye karar verdi.",
+    "correct_az": "Yorğun olmasına baxmayaraq, işi bitirməyə qərar verdi.",
+    "exp_en": "'Aunque' ('although') introduces a factual concession when used with the indicative ('estaba').",
+    "exp_tr": "'Aunque' ('-mesine rağmen') gerçek bir durumu bildirirken haber kipiyle ('estaba') kullanılır.",
+    "exp_az": "'Aunque' ('baxmayaraq') real faktı bildirəndə xəbər şəkli ('estaba') ilə işlənir."
+  },
+  {
+    "language": "es",
+    "level": "B2",
+    "prompt_en": "Me habría gustado que me avisaras con antelación.",
+    "prompt_tr": "Me habría gustado que me avisaras con antelación.",
+    "prompt_az": "Me habría gustado que me avisaras con antelación.",
+    "options_en": [
+      "I had informed you in advance.",
+      "I would have liked you to notify me in advance.",
+      "I was not expecting any notice."
+    ],
+    "options_tr": [
+      "Sana önceden haber vermiştim.",
+      "Keşke bana önceden haber verseydin.",
+      "Haber beklemiyordum."
+    ],
+    "options_az": [
+      "Mən sənə əvvəlcədən xəbər vermişdim.",
+      "Kaş mənə əvvəlcədən xəbər verəydin.",
+      "Mən xəbər gözləmirdim."
+    ],
+    "correct_en": "I would have liked you to notify me in advance.",
+    "correct_tr": "Keşke bana önceden haber verseydin.",
+    "correct_az": "Kaş mənə əvvəlcədən xəbər verəydin.",
+    "exp_en": "'Con antelación' means 'in advance / beforehand'.",
+    "exp_tr": "'Con antelación' 'önceden / vaktinden önce' anlamına gelir.",
+    "exp_az": "'Con antelación' 'əvvəlcədən' deməkdir."
+  },
+  {
+    "language": "es",
+    "level": "C1",
+    "prompt_en": "No es que no quiera ayudarte, sino que no sé cómo hacerlo.",
+    "prompt_tr": "No es que no quiera ayudarte, sino que no sé cómo hacerlo.",
+    "prompt_az": "No es que no quiera ayudarte, sino que no sé cómo hacerlo.",
+    "options_en": [
+      "I do not want to help you.",
+      "It's not that I don't want to help you, but that I don't know how to do it.",
+      "I have already helped you."
+    ],
+    "options_tr": [
+      "Sana yardım etmek istemiyorum.",
+      "Sana yardım etmek istemediğimden değil, nasıl yapacağımı bilmediğimden.",
+      "Sana zaten yardım ettim."
+    ],
+    "options_az": [
+      "Mən sənə kömək etmək istəmirəm.",
+      "Sənə kömək etmək istəyirəm, amma necə edəcəyimi bilmirəm.",
+      "Mən artıq sənə kömək etmişəm."
+    ],
+    "correct_en": "It's not that I don't want to help you, but that I don't know how to do it.",
+    "correct_tr": "Sana yardım etmek istemediğimden değil, nasıl yapacağımı bilmediğimden.",
+    "correct_az": "Sənə kömək etmək istəyirəm, amma necə edəcəyimi bilmirəm.",
+    "exp_en": "'No es que + subjunctive, sino que + indicative' rejects a false reason and provides the real one.",
+    "exp_tr": "'No es que + subjuntivo, sino que + indicativo' yanlış nedeni reddedip gerçek nedeni açıklar.",
+    "exp_az": "'No es que + subjuntivo, sino que + indicativo' yanlış səbəbi inkar edib əsl səbəbi bildirir."
+  },
+  {
+    "language": "es",
+    "level": "C1",
+    "prompt_en": "Cuanto más se cuestiona una idea, más posibilidades hay de comprenderla a fondo.",
+    "prompt_tr": "Cuanto más se cuestiona una idea, más posibilidades hay de comprenderla a fondo.",
+    "prompt_az": "Cuanto más se cuestiona una idea, más posibilidades hay de comprenderla a fondo.",
+    "options_en": [
+      "Questioning ideas prevents understanding them.",
+      "The more an idea is questioned, the greater the chance of understanding it thoroughly.",
+      "All ideas should be accepted immediately."
+    ],
+    "options_tr": [
+      "Fikirleri sorgulamak anlaşılmalarını engeller.",
+      "Bir fikir ne kadar çok sorgulanırsa, onu derinlemesine anlama olasılığı o kadar artar.",
+      "Tüm fikirler hemen kabul edilmelidir."
+    ],
+    "options_az": [
+      "Fikirləri sorğulamaq onların anlaşılmasına mane olur.",
+      "Bir fikir nə qədər çox sorğulanırsa, onu dərindən anlamaq imkanı bir o qədər artır.",
+      "Bütün fikirlər dərhal qəbul edilməlidir."
+    ],
+    "correct_en": "The more an idea is questioned, the greater the chance of understanding it thoroughly.",
+    "correct_tr": "Bir fikir ne kadar çok sorgulanırsa, onu derinlemesine anlama olasılığı o kadar artar.",
+    "correct_az": "Bir fikir nə qədər çox sorğulanırsa, onu dərindən anlamaq imkanı bir o qədər artır.",
+    "exp_en": "'Cuanto más..., más...' expresses proportional increase ('the more..., the more...').",
+    "exp_tr": "'Cuanto más..., más...' 'ne kadar çok..., o kadar çok...' orantısını kurar.",
+    "exp_az": "'Cuanto más..., más...' 'nə qədər çox..., bir o qədər...' nisbətini bildirir."
+  },
+  {
+    "language": "es",
+    "level": "C2",
+    "prompt_en": "De no haber intervenido a tiempo, las consecuencias habrían sido mucho más graves.",
+    "prompt_tr": "De no haber intervenido a tiempo, las consecuencias habrían sido mucho más graves.",
+    "prompt_az": "De no haber intervenido a tiempo, las consecuencias habrían sido mucho más graves.",
+    "options_en": [
+      "Because they intervened in time, the consequences were mild.",
+      "The intervention had no effect.",
+      "Had they not intervened in time, the consequences would have been much more serious."
+    ],
+    "options_tr": [
+      "Zamanında müdahale edildiği için sonuçlar hafif oldu.",
+      "Müdahalenin hiçbir etkisi olmadı.",
+      "Zamanında müdahale edilmeseydi, sonuçlar çok daha ciddi olurdu."
+    ],
+    "options_az": [
+      "Vaxtında müdaxilə edildiyi üçün nəticələr yüngül oldu.",
+      "Müdaxilənin heç bir təsiri olmadı.",
+      "Vaxtında müdaxilə edilməsəydi, nəticələr daha ciddi olardı."
+    ],
+    "correct_en": "Had they not intervened in time, the consequences would have been much more serious.",
+    "correct_tr": "Zamanında müdahale edilmeseydi, sonuçlar çok daha ciddi olurdu.",
+    "correct_az": "Vaxtında müdaxilə edilməsəydi, nəticələr daha ciddi olardı.",
+    "exp_en": "'De + infinitivo compuesto' is a concise C2 equivalent of 'Si no hubiera intervenido...'.",
+    "exp_tr": "'De + infinitivo compuesto' yapısı 'Eğer müdahale edilmeseydi...' anlamında ileri düzey koşul kalıbıdır.",
+    "exp_az": "'De + infinitivo compuesto' quruluşu 'Əgər müdaxilə edilməsəydi...' mənasını verən C2 səviyyəli ifadədir."
+  },
+  {
+    "language": "es",
+    "level": "C2",
+    "prompt_en": "La legitimidad de una afirmación no depende de la seguridad con que se formule, sino de la solidez de los argumentos que la sustentan.",
+    "prompt_tr": "La legitimidad de una afirmación no depende de la seguridad con que se formule, sino de la solidez de los argumentos que la sustentan.",
+    "prompt_az": "La legitimidad de una afirmación no depende de la seguridad con que se formule, sino de la solidez de los argumentos que la sustentan.",
+    "options_en": [
+      "The more confidently a claim is stated, the truer it is.",
+      "The legitimacy of a claim depends not on how confidently it is stated, but on the soundness of the arguments supporting it.",
+      "Claims do not need evidence."
+    ],
+    "options_tr": [
+      "Bir iddia ne kadar kendinden emin söylenirse o kadar doğrudur.",
+      "Bir iddianın geçerliliği dile getirilme özgüvenine değil, onu destekleyen argümanların sağlamlığına bağlıdır.",
+      "İddiaların kanıta ihtiyacı yoktur."
+    ],
+    "options_az": [
+      "Bir iddia nə qədər inamla deyilirsə, bir o qədər doğrudur.",
+      "İddianın əsaslılığı onu dəstəkləyən arqumentlərin gücündən asılıdır.",
+      "İddiaların sübuta ehtiyacı yoxdur."
+    ],
+    "correct_en": "The legitimacy of a claim depends not on how confidently it is stated, but on the soundness of the arguments supporting it.",
+    "correct_tr": "Bir iddianın geçerliliği dile getirilme özgüvenine değil, onu destekleyen argümanların sağlamlığına bağlıdır.",
+    "correct_az": "İddianın əsaslılığı onu dəstəkləyən arqumentlərin gücündən asılıdır.",
+    "exp_en": "'No depende de..., sino de...' contrasts superficial confidence with argumentative rigor.",
+    "exp_tr": "'No depende de..., sino de...' '...e değil, ...e bağlıdır' karşıtlığını kurar.",
+    "exp_az": "'No depende de..., sino de...' '...dan deyil, ...dan asılıdır' qarşılaşdırmasını bildirir."
+  }
+]

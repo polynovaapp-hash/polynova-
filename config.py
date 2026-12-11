@@ -7,7 +7,7 @@ DATABASE_PATH = BASE_DIR / "database" / "linguapath.db"
 os.makedirs(DATABASE_PATH.parent, exist_ok=True)
 load_dotenv(BASE_DIR / ".env")
 class Config:
-    SECRET_KEY = os.environ.get("SECRET_KEY", "dev-only-change-me")
+    SECRET_KEY = os.environ.get("SECRET_KEY")
     SQLALCHEMY_DATABASE_URI = os.environ.get("DATABASE_URL", f"sqlite:///{DATABASE_PATH.as_posix()}")
     SQLALCHEMY_TRACK_MODIFICATIONS = False
     WTF_CSRF_ENABLED = True

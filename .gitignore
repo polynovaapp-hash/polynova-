@@ -1,4 +1,4 @@
-﻿.env
+.env
 .venv/
 venv/
 __pycache__/
@@ -7,3 +7,7 @@ __pycache__/
 .pytest_cache/
 instance/
 .DS_Store
+.env.*
+!.env.example
+database/*.db*
+static/uploads/
